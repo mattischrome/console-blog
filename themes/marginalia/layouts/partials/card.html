@@ -38,7 +38,7 @@
     {{ with partial "first-category.html" . }}<span class="chip">{{ . }}</span>{{ end }}
     <h2 class="card-title">{{ .Title }}</h2>
     {{- /* Photo posts stay image-first; other layouts get a text teaser */ -}}
-    {{ if not $isPhoto }}<p class="card-summary">{{ .Summary | plainify | truncate 140 }}</p>{{ end }}
+    {{ if not $isPhoto }}<p class="card-summary">{{ partial "plain-summary.html" . | truncate 140 }}</p>{{ end }}
   </a>
   <footer class="card-meta">
     {{ partial "post-meta.html" . }}

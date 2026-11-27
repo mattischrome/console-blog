@@ -6,8 +6,11 @@
     {{< marginnote >}}A loose thought that belongs nearby.{{< /marginnote >}}
 
   On narrow screens the ⊕ symbol toggles the note inline (no JavaScript).
+  The <x-margin> wrapper (an unstyled inline custom element) lets
+  partials/plain-summary.html drop this from card summaries and meta
+  descriptions.
 */ -}}
 {{- $id := printf "mn-%s-%d" (.Page.File.ContentBaseName | urlize) .Ordinal -}}
-<label for="{{ $id }}" class="margin-toggle" aria-hidden="true">&#8853;</label>
+<x-margin><label for="{{ $id }}" class="margin-toggle" aria-hidden="true">&#8853;</label>
 <input type="checkbox" id="{{ $id }}" class="margin-toggle">
-<span class="marginnote">{{ .Inner | .Page.RenderString }}</span>
+<span class="marginnote">{{ .Inner | .Page.RenderString }}</span></x-margin>

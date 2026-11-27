@@ -5,10 +5,13 @@
     {{< marginfigure src="images/sketch.jpg" alt="A pencil sketch" caption="Drawn on the train." >}}
 
   On narrow screens the ⊕ symbol toggles the figure inline.
+  The <x-margin> wrapper (an unstyled inline custom element) lets
+  partials/plain-summary.html drop this from card summaries and meta
+  descriptions.
 */ -}}
 {{- $id := printf "mf-%s-%d" (.Page.File.ContentBaseName | urlize) .Ordinal -}}
 {{- $img := .Page.Resources.Get (.Get "src") -}}
-<label for="{{ $id }}" class="margin-toggle" aria-hidden="true">&#8853;</label>
+<x-margin><label for="{{ $id }}" class="margin-toggle" aria-hidden="true">&#8853;</label>
 <input type="checkbox" id="{{ $id }}" class="margin-toggle">
 <span class="marginnote margin-figure">
   {{- if $img -}}
@@ -19,4 +22,4 @@
   <em>Image not found: {{ .Get "src" }}</em>
   {{- end -}}
   {{ with .Get "caption" }}<span class="margin-caption">{{ . | markdownify }}</span>{{ end }}
-</span>
+</span></x-margin>

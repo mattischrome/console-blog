@@ -10,8 +10,11 @@
     • narrow screens — the margin disappears, the number becomes a toggle
       (a checkbox + label, no JavaScript) that reveals the note inline.
   IDs must be unique per page: bundle name + shortcode ordinal.
+  The <x-margin> wrapper (an unstyled inline custom element) lets
+  partials/plain-summary.html drop this from card summaries and meta
+  descriptions.
 */ -}}
 {{- $id := printf "sn-%s-%d" (.Page.File.ContentBaseName | urlize) .Ordinal -}}
-<label for="{{ $id }}" class="margin-toggle sidenote-number" aria-hidden="true"></label>
+<x-margin><label for="{{ $id }}" class="margin-toggle sidenote-number" aria-hidden="true"></label>
 <input type="checkbox" id="{{ $id }}" class="margin-toggle">
-<span class="sidenote">{{ .Inner | .Page.RenderString }}</span>
+<span class="sidenote">{{ .Inner | .Page.RenderString }}</span></x-margin>

@@ -1,0 +1,9 @@
+{{- /*
+  plain-summary.html — a page's summary as plain text, without the content of
+  margin shortcodes (sidenote, marginnote, marginfigure). Those wrap their
+  output in <x-margin> … </x-margin> so it can be cut out here; otherwise a
+  note in the first paragraph would run into the card teaser. (HTML comments
+  don't work as markers: Hugo strips them from rendered content.)
+*/ -}}
+{{- $s := replaceRE `(?s)<x-margin>.*?</x-margin>` "" (string .Summary) -}}
+{{- return ($s | plainify | htmlUnescape | strings.TrimSpace) -}}
