@@ -1,5 +1,5 @@
 ---
-title: 'The Second Plane'
+title: 'A Year Ago: The Second Plane'
 categories: Photo
 date: '2026-12-01'
 tags: 
