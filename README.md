@@ -8,6 +8,7 @@ The source for [mattischrome.com](https://mattischrome.com), a personal blog abo
 - [Shortcodes](#shortcodes)
 - [Category colours](#category-colours)
 - [The Now page](#the-now-page)
+- [The Stats page](#the-stats-page)
 - [Deploying](#deploying)
 
 ## Running it locally
@@ -184,6 +185,19 @@ If you update this table, regenerate the swatches too: they are 48×20 SVGs in `
 
 - **`source: lastfm`** pulls top albums from Last.fm when the site is built. It needs a `HUGO_LASTFM_API_KEY` environment variable, set on Netlify. Without the key, or if Last.fm is down, that shelf is skipped with a warning and the build carries on.
 - **`source: folder`** shows the covers in a subfolder of the bundle (e.g. `book_covers/`), newest first. Name the files `YYYY-MM-DD-some-title.jpg`, using the date you started the book or film. The newest date becomes the page's "Updated" date.
+
+## The Stats page
+
+The [/stats](https://mattischrome.com/stats/) page is worked out from the posts every time the site builds, so there's nothing to run or update by hand. It shows:
+
+- the total words written, plus post count, average post length and similar headline numbers
+- a GitHub-style grid of posts per month (months across, years down), shaded on a square-root scale so one very busy month doesn't wash out the rest
+- bar charts of words in the five categories with the most posts, and of words by day of the week
+- odds and ends: the busiest month, the longest run of months with a post, the longest gap, the longest post, tag and category counts and so on
+
+The charts are plain HTML and CSS, with no JavaScript. Words are Hugo's `.WordCount`, and a post counts only under its first category. The "most used tag" skips spelled-out year tags such as "Twenty Six", because every post has one.
+
+The template is `layouts/stats/single.html` and the styles are in `assets/css/stats.css`. `content/stats/index.md` holds the intro text and puts the page in the menu. Drafts are counted only when you preview with `hugo serve -D`.
 
 ## Deploying
 
