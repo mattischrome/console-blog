@@ -1,0 +1,179 @@
+/* /stats/ page (layouts/stats/single.html). No JavaScript: the heatmap is a
+   table and the bars take their width from --w. Colours come from the
+   theme's tokens and the page's --cat, so dark mode just works. */
+.stats {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+.stats-updated {
+  margin-top: -0.5em;
+  color: var(--ink-soft);
+  font-size: 0.9em;
+}
+
+.stats-section { margin: 3rem 0; }
+.stats small { color: var(--ink-soft); font-size: 0.85em; }
+
+/* ---- Headline numbers --------------------------------------------------- */
+.stats-hero { margin: 2rem 0 3rem; }
+
+.stats-big { margin: 0 0 1.5rem; line-height: 1; }
+.stats-big-num {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3rem, 12vw, 5.5rem);
+  letter-spacing: -0.03em;
+  color: var(--cat-deep);
+}
+.stats-big-label {
+  font-family: var(--font-meta);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+
+.stats-tiles {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.75rem;
+}
+.stats-tiles li {
+  background: var(--card-bg);
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+.stats-num {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: var(--ink);
+}
+
+/* ---- Heatmap ------------------------------------------------------------- */
+.heatmap-wrap { overflow-x: auto; }
+
+.heatmap {
+  border-collapse: separate;
+  border-spacing: 3px;
+  width: 100%;
+  max-width: 32rem;   /* keeps the cells roughly square */
+  min-width: 20rem;
+  table-layout: fixed;
+  font-family: var(--font-meta);
+  font-size: 0.75rem;
+}
+.heatmap th {
+  font-weight: normal;
+  color: var(--ink-soft);
+  text-align: center;
+}
+.heatmap thead th:first-child,
+.heatmap tbody th { width: 3.2em; text-align: right; padding-right: 0.4em; }
+.heatmap abbr { text-decoration: none; }
+.heatmap .heatmap-total { width: 3.2em; text-align: right; color: var(--ink-soft); }
+.heatmap td:not(.heatmap-total) {
+  height: clamp(1.1rem, 5.5vw, 2rem);  /* aspect-ratio is unreliable on table cells */
+  border-radius: 3px;
+  padding: 0;
+}
+
+/* Five levels, GitHub-style: 0 = none, 4 = the busiest months */
+.hm-0 { background: var(--paper-2, var(--line)); outline: 1px solid var(--line); outline-offset: -1px; }
+.hm-1 { background: color-mix(in srgb, var(--cat) 25%, var(--paper)); }
+.hm-2 { background: color-mix(in srgb, var(--cat) 50%, var(--paper)); }
+.hm-3 { background: color-mix(in srgb, var(--cat) 75%, var(--paper)); }
+.hm-4 { background: var(--cat); }
+.hm-future { background: transparent; }
+
+.heatmap-key {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 3px;
+  margin: 0.5rem 0 0;
+  font-family: var(--font-meta);
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+.heatmap-key span { width: 0.9rem; height: 0.9rem; border-radius: 3px; }
+.heatmap-key span:first-child { margin-left: 0.4em; }
+.heatmap-key span:last-child { margin-right: 0.4em; }
+
+/* ---- Bar charts ---------------------------------------------------------- */
+.bars {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: max-content 1fr max-content;
+  gap: 0.6rem 0.9rem;
+  align-items: center;
+}
+.bars li { display: contents; }
+
+.bar-label { font-weight: 600; }
+.bar-track { display: block; min-width: 4rem; }
+.bar {
+  display: block;
+  width: var(--w, 0%);
+  min-width: 3px;
+  height: 1.4rem;
+  background: var(--cat);
+  border-radius: 0 5px 5px 0;
+}
+.bar-value {
+  font-family: var(--font-meta);
+  font-size: 0.85rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.bars small { font-size: 0.75rem; }
+
+/* Weekdays: one colour, with the top day picked out */
+.bars-days .bar { background: color-mix(in srgb, var(--cat) 45%, var(--paper)); }
+.bars-days .is-top .bar { background: var(--cat); }
+.bars-days .bar-label { font-weight: normal; }
+.bars-days .is-top .bar-label { font-weight: 600; }
+
+@media (max-width: 34rem) {
+  .bars { grid-template-columns: 1fr max-content; }
+  .bar-label { grid-column: 1 / -1; margin-bottom: -0.4rem; }
+}
+
+/* ---- Facts --------------------------------------------------------------- */
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem 1.5rem;
+  margin: 0;
+}
+.facts div {
+  border-top: 2px dashed var(--line);
+  padding-top: 0.6rem;
+}
+.facts dt {
+  font-family: var(--font-meta);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-soft);
+}
+.facts dd {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.3;
+}
+.facts dd small { font-family: var(--font-body); font-weight: normal; }

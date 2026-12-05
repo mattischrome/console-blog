@@ -1,0 +1,287 @@
+{{- /*
+  stats/single.html — the /stats/ page (content/stats/index.md, type: stats).
+
+  Everything is worked out here at build time from the posts section, so
+  there is no script to run and no JavaScript: the heatmap is a table and
+  the bar charts are divs whose width comes from a --w custom property.
+  Styles are in assets/css/stats.css.
+
+  Words are Hugo's .WordCount; a post's category is its FIRST category
+  (partials/first-category.html), the same rule the theme uses for colours.
+*/ -}}
+{{ define "main" }}
+{{- with resources.Get "css/stats.css" }}
+  {{- $css := . | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- end }}
+
+{{- $posts := (where site.RegularPages "Section" "posts").ByDate }}
+{{- $s := newScratch }}
+{{- $total := 0 }}
+{{- $images := 0 }}
+{{- $longest := false }}
+{{- $prev := false }}
+{{- $gapDays := 0 }}{{ $gapFrom := false }}{{ $gapTo := false }}
+{{- $catKeys := slice }}
+
+{{- range $post := $posts }}
+  {{- $w := .WordCount }}
+  {{- $total = add $total $w }}
+  {{- $images = add $images (len (.Resources.ByType "image")) }}
+  {{- if or (not $longest) (gt $w $longest.WordCount) }}{{ $longest = . }}{{ end }}
+
+  {{- $y := .Date.Year }}
+  {{- $s.Add (printf "ym-%d-%d" $y (int .Date.Month)) 1 }}
+  {{- $s.Add (printf "yp-%d" $y) 1 }}
+  {{- $s.Add (printf "yw-%d" $y) $w }}
+
+  {{- $dow := printf "%s" .Date.Weekday }}
+  {{- $s.Add (printf "dw-%s" $dow) $w }}
+  {{- $s.Add (printf "dp-%s" $dow) 1 }}
+
+  {{- with partial "first-category.html" . }}
+    {{- $key := . | lower | urlize }}
+    {{- if not (in $catKeys $key) }}
+      {{- $catKeys = $catKeys | append $key }}
+      {{- $s.SetInMap "catname" $key . }}
+    {{- end }}
+    {{- $s.Add (printf "cp-%s" $key) 1 }}
+    {{- $s.Add (printf "cw-%s" $key) $w }}
+  {{- end }}
+
+  {{- with $prev }}
+    {{- $d := math.Floor (div ($post.Date.Sub .Date).Hours 24) }}
+    {{- if gt $d $gapDays }}{{ $gapDays = $d }}{{ $gapFrom = . }}{{ $gapTo = $post }}{{ end }}
+  {{- end }}
+  {{- $prev = . }}
+{{- end }}
+
+{{- $count := len $posts }}
+{{- $first := index $posts 0 }}
+{{- $last := index $posts (sub $count 1) }}
+{{- $firstYear := $first.Date.Year }}
+{{- $thisYear := now.Year }}
+{{- $thisMonth := int now.Month }}
+{{- $months := slice "Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec" }}
+{{- $monthNames := slice "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December" }}
+
+{{- /* Month-level figures: busiest month, longest run of months with a post */}}
+{{- $maxM := 0 }}{{ $maxMy := 0 }}{{ $maxMm := 0 }}
+{{- $run := 0 }}{{ $bestRun := 0 }}{{ $bestRunEnd := "" }}
+{{- $firstMonth := int $first.Date.Month }}
+{{- range $y := seq $firstYear $thisYear }}
+  {{- range $m := seq 12 }}
+    {{- if and (eq $y $firstYear) (lt $m $firstMonth) }}{{ continue }}{{ end }}
+    {{- if and (eq $y $thisYear) (gt $m $thisMonth) }}{{ break }}{{ end }}
+    {{- $c := $s.Get (printf "ym-%d-%d" $y $m) | default 0 }}
+    {{- if gt $c $maxM }}{{ $maxM = $c }}{{ $maxMy = $y }}{{ $maxMm = $m }}{{ end }}
+    {{- if gt $c 0 }}
+      {{- $run = add $run 1 }}
+      {{- if gt $run $bestRun }}{{ $bestRun = $run }}{{ $bestRunEnd = printf "%s %d" (index $monthNames (sub $m 1)) $y }}{{ end }}
+    {{- else }}
+      {{- $run = 0 }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+
+{{- /* Year-level figures */}}
+{{- $topYearP := 0 }}{{ $topYearPn := 0 }}
+{{- $topYearW := 0 }}{{ $topYearWn := 0 }}
+{{- range $y := seq $firstYear $thisYear }}
+  {{- $p := $s.Get (printf "yp-%d" $y) | default 0 }}
+  {{- $w := $s.Get (printf "yw-%d" $y) | default 0 }}
+  {{- if gt $p $topYearPn }}{{ $topYearP = $y }}{{ $topYearPn = $p }}{{ end }}
+  {{- if gt $w $topYearWn }}{{ $topYearW = $y }}{{ $topYearWn = $w }}{{ end }}
+{{- end }}
+
+{{- /* Days of the week, Monday first */}}
+{{- $days := slice "Monday" "Tuesday" "Wednesday" "Thursday" "Friday" "Saturday" "Sunday" }}
+{{- $dayRows := slice }}
+{{- range $days }}
+  {{- $dayRows = $dayRows | append (dict
+        "name" .
+        "words" ($s.Get (printf "dw-%s" .) | default 0)
+        "posts" ($s.Get (printf "dp-%s" .) | default 0)) }}
+{{- end }}
+{{- $topDayW := index (sort $dayRows "words" "desc") 0 }}
+{{- $topDayP := index (sort $dayRows "posts" "desc") 0 }}
+{{- $quietDay := index (sort $dayRows "words" "asc") 0 }}
+{{- $maxDayW := $topDayW.words }}
+
+{{- /* Categories: the five with the most posts, drawn by words */}}
+{{- $cats := slice }}
+{{- range $catKeys }}
+  {{- $cats = $cats | append (dict
+        "key" .
+        "name" (index ($s.Get "catname") .)
+        "posts" ($s.Get (printf "cp-%s" .))
+        "words" ($s.Get (printf "cw-%s" .))) }}
+{{- end }}
+{{- $top5 := sort (first 5 (sort $cats "posts" "desc")) "words" "desc" }}
+{{- $maxCatW := (index $top5 0).words }}
+
+{{- /* Tags, leaving out the spelled-out year tags every post gets */}}
+{{- $yearTag := `(?i)^(ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)( (one|two|three|four|five|six|seven|eight|nine))?)$` }}
+{{- $topTag := false }}
+{{- range site.Taxonomies.tags.ByCount }}
+  {{- if not (findRE $yearTag .Page.Title) }}{{ $topTag = . }}{{ break }}{{ end }}
+{{- end }}
+
+<article class="stats">
+  <header>
+    <h1>{{ .Title }}</h1>
+    <p class="stats-updated">As of <time datetime="{{ now.Format "2006-01-02" }}">{{ now.Format "2 January 2006" }}</time></p>
+  </header>
+
+  {{ .Content }}
+
+  <section class="stats-hero" aria-label="Totals">
+    <p class="stats-big">
+      <span class="stats-big-num">{{ lang.FormatNumber 0 $total }}</span>
+      <span class="stats-big-label">words written</span>
+    </p>
+    <ul class="stats-tiles">
+      <li><span class="stats-num">{{ lang.FormatNumber 0 $count }}</span> posts</li>
+      <li><span class="stats-num">{{ lang.FormatNumber 0 (div $total $count) }}</span> words per post, on average</li>
+      <li><span class="stats-num">{{ sub $thisYear $firstYear }}</span> years since the first post</li>
+      <li><span class="stats-num">{{ lang.FormatNumber 1 (div (float $total) 90000) }}</span> novels’ worth, at 90,000 words each</li>
+    </ul>
+  </section>
+
+  <section class="stats-section">
+    <h2>Posts by month</h2>
+    <div class="heatmap-wrap">
+      <table class="heatmap">
+        <caption class="visually-hidden">Number of posts published each month, by year</caption>
+        {{- /* Shades are on a square-root scale, so one huge month (an import,
+               say) doesn't wash out all the ordinary ones. */}}
+        <thead>
+          <tr>
+            <th scope="col"><span class="visually-hidden">Year</span></th>
+            {{- range $i, $m := $months }}
+            <th scope="col"><abbr title="{{ index $monthNames $i }}">{{ substr $m 0 1 }}</abbr></th>
+            {{- end }}
+            <th scope="col" class="heatmap-total">Posts</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{- range $y := seq $thisYear -1 $firstYear }}
+          <tr>
+            <th scope="row">{{ $y }}</th>
+            {{- range $i, $m := seq 12 }}
+              {{- $c := $s.Get (printf "ym-%d-%d" $y $m) | default 0 }}
+              {{- $label := printf "%s %d: %d post%s" (index $monthNames $i) $y $c (cond (eq $c 1) "" "s") }}
+              {{- if and (eq $y $thisYear) (gt $m $thisMonth) }}
+            <td class="hm-future"></td>
+              {{- else }}
+              {{- $lvl := 0 }}
+              {{- if gt $c 0 }}{{ $lvl = int (math.Ceil (mul 4 (math.Sqrt (div (float $c) $maxM)))) }}{{ end }}
+            <td class="hm-{{ $lvl }}" title="{{ $label }}"><span class="visually-hidden">{{ $label }}</span></td>
+              {{- end }}
+            {{- end }}
+            <td class="heatmap-total">{{ $s.Get (printf "yp-%d" $y) | default 0 }}</td>
+          </tr>
+          {{- end }}
+        </tbody>
+      </table>
+    </div>
+    <p class="heatmap-key" aria-hidden="true">
+      Fewer
+      <span class="hm-0"></span><span class="hm-1"></span><span class="hm-2"></span><span class="hm-3"></span><span class="hm-4"></span>
+      More
+    </p>
+  </section>
+
+  <section class="stats-section">
+    <h2>Words in the five biggest categories</h2>
+    <ol class="bars">
+      {{- range $top5 }}
+      <li class="{{ partial "category-class.html" (dict "Params" (dict "categories" .name) "Kind" "page") }}">
+        <span class="bar-label">{{ $c := . }}{{ with site.GetPage (printf "/categories/%s" .key) }}<a href="{{ .RelPermalink }}">{{ $c.name }}</a>{{ else }}{{ $c.name }}{{ end }}</span>
+        <span class="bar-track"><span class="bar" style="{{ printf "--w: %.2f%%" (mul 100 (div (float .words) $maxCatW)) | safeCSS }}"></span></span>
+        <span class="bar-value">{{ lang.FormatNumber 0 .words }} <small>words · {{ .posts }} posts</small></span>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  <section class="stats-section">
+    <h2>Words by day of the week</h2>
+    <ol class="bars bars-days">
+      {{- range $dayRows }}
+      <li{{ if eq .name $topDayW.name }} class="is-top"{{ end }}>
+        <span class="bar-label">{{ .name }}</span>
+        <span class="bar-track"><span class="bar" style="{{ printf "--w: %.2f%%" (mul 100 (div (float .words) $maxDayW)) | safeCSS }}"></span></span>
+        <span class="bar-value">{{ lang.FormatNumber 0 .words }} <small>words</small></span>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  <section class="stats-section">
+    <h2>Odds and ends</h2>
+    <dl class="facts">
+      <div>
+        <dt>Most words written on a</dt>
+        <dd>{{ $topDayW.name }} <small>({{ lang.FormatNumber 0 $topDayW.words }} words)</small></dd>
+      </div>
+      {{- if ne $topDayP.name $topDayW.name }}
+      <div>
+        <dt>Most posts published on a</dt>
+        <dd>{{ $topDayP.name }} <small>({{ $topDayP.posts }} posts)</small></dd>
+      </div>
+      {{- end }}
+      <div>
+        <dt>Quietest day</dt>
+        <dd>{{ $quietDay.name }} <small>({{ lang.FormatNumber 0 $quietDay.words }} words)</small></dd>
+      </div>
+      <div>
+        <dt>Most posts in a year</dt>
+        <dd>{{ $topYearPn }} <small>in {{ $topYearP }}</small></dd>
+      </div>
+      <div>
+        <dt>Most words in a year</dt>
+        <dd>{{ lang.FormatNumber 0 $topYearWn }} <small>in {{ $topYearW }}</small></dd>
+      </div>
+      <div>
+        <dt>Busiest month</dt>
+        <dd>{{ index $monthNames (sub $maxMm 1) }} {{ $maxMy }} <small>({{ $maxM }} posts)</small></dd>
+      </div>
+      <div>
+        <dt>Longest run of months with a post</dt>
+        <dd>{{ $bestRun }} months <small>(to {{ $bestRunEnd }})</small></dd>
+      </div>
+      {{- with $gapTo }}
+      <div>
+        <dt>Longest gap between posts</dt>
+        <dd>{{ lang.FormatNumber 0 $gapDays }} days <small>({{ $gapFrom.Date.Format "January 2006" }} to {{ .Date.Format "January 2006" }}, ended by <a href="{{ .RelPermalink }}">{{ .Title }}</a>)</small></dd>
+      </div>
+      {{- end }}
+      <div>
+        <dt>Longest post</dt>
+        <dd><a href="{{ $longest.RelPermalink }}">{{ $longest.Title }}</a> <small>({{ lang.FormatNumber 0 $longest.WordCount }} words)</small></dd>
+      </div>
+      <div>
+        <dt>First post</dt>
+        <dd><a href="{{ $first.RelPermalink }}">{{ $first.Title }}</a> <small>({{ $first.Date.Format "2 January 2006" }})</small></dd>
+      </div>
+      <div>
+        <dt>Latest post</dt>
+        <dd><a href="{{ $last.RelPermalink }}">{{ $last.Title }}</a> <small>({{ $last.Date.Format "2 January 2006" }})</small></dd>
+      </div>
+      <div>
+        <dt>Tags</dt>
+        <dd>{{ lang.FormatNumber 0 (len site.Taxonomies.tags) }}{{ with $topTag }} <small>(most used: <a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a>, on {{ .Count }} posts)</small>{{ end }}</dd>
+      </div>
+      <div>
+        <dt>Categories</dt>
+        <dd>{{ len site.Taxonomies.categories }}</dd>
+      </div>
+      <div>
+        <dt>Images in posts</dt>
+        <dd>{{ lang.FormatNumber 0 $images }}</dd>
+      </div>
+    </dl>
+  </section>
+</article>
+{{ end }}
