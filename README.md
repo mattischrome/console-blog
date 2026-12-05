@@ -94,7 +94,7 @@ Things to know:
   Raise `-crf` (to 28, say) for a smaller file or lower it (to 23) for better quality; moving water and foliage need the lower end. Add `-t 15` before the output name to keep only the first 15 seconds. For the Ortigia castle clip, that took 19.3 MB down to 5.9 MB. Commit only the MP4, not the `.MOV`.
 - **Write the image as markdown or a shortcode, not raw HTML.** A raw `<img src="…">` tag skips the image processing and is served full size.
 - **SVGs** are served as they are.
-- **Old image URLs keep working.** Images used to live in `static/assets/images/`. They were moved into their post bundles in November 2026. `static/_redirects` sends the old URLs to the new ones, and `static_to_bundle_moves.csv` lists every move.
+- **Old image URLs keep working.** Images used to live in `static/assets/images/`. They were moved into their post bundles in November 2026. `static/_redirects` sends the old URLs to the new ones.
 
 ## Shortcodes
 
