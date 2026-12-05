@@ -9,6 +9,7 @@ tags:
   - "Walks"
 draft: false
 hero: images/echidna.jpg
+layout: photo
 ---
 
 We went for a walk near Maria's place in Buninyong and encountered this [Echidna](https://en.wikipedia.org/wiki/Echidna). They were just there minding their own business and foraging for insects. It was really fun to watch.
