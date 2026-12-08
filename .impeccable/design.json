@@ -530,7 +530,7 @@
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Running text at a 42rem measure."
+        "purpose": "Running text at a 36rem measure (about 72 characters)."
       },
       "body-short": {
         "displayName": "Body (short)",
@@ -603,11 +603,11 @@
       },
       {
         "name": "margin-lane",
-        "value": "72rem"
+        "value": "58rem"
       },
       {
         "name": "rail",
-        "value": "96rem"
+        "value": "80rem"
       }
     ]
   },
@@ -684,7 +684,7 @@
       "Sticker cards: 2px ink outline, 14px corners, hard offset shadow in `--cat`, slight alternating tilt.",
       "One category colour per page, set by the post's first category, with a bright `--cat` for decoration and a darker `--cat-deep` for text.",
       "Three type voices: a rounded sans for display, Charter-style serif for reading, monospace for metadata.",
-      "A Tufte reading column (42rem) with a 15rem margin lane for notes and figures.",
+      "A Tufte reading column (36rem, about 72 characters) with a 15rem margin lane for notes and figures.",
       "Flat paper with no gradients and no blur. All depth comes from offset shadows in solid colour.",
       "Light and dark themes through `light-dark()`, following the system setting with a manual toggle."
     ],
@@ -729,7 +729,7 @@
       "**Do** draw every new interactive or container element as a sticker: 2px `var(--ink)` outline, card surface, hard `Npx Npx 0 var(--cat)` shadow sized by the Shadow Vocabulary.",
       "**Do** use the tokens (`--paper`, `--card-bg`, `--ink`, `--ink-soft`, `--line`, `--cat`, `--cat-deep`) and never literal `white` or `#fff`, so dark mode keeps working.",
       "**Do** set text in category colour only through `--cat-deep`.",
-      "**Do** keep long-form text calm: a 42rem measure, Charter at 1.65 line height, notes in the margin rather than in boxes inside the text.",
+      "**Do** keep long-form text calm: a 36rem measure (about 72 characters), Charter at 1.65 line height, notes in the margin rather than in boxes inside the text.",
       "**Do** keep enhancements optional: every component must render and work without JavaScript.",
       "**Do** keep the AI-disclosure caption on generated hero images (mono caption under the hero).",
       "**Do** route every image through `responsive-img.html` (markdown images or `{{< figure >}}`, never raw `<img>`)."

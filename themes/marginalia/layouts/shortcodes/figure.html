@@ -16,7 +16,7 @@
 <figure{{ with .Get "class" }} class="{{ . }}"{{ end }}>
   {{- with .Get "link" }}<a href="{{ . }}">{{ end -}}
   {{- if and $img (eq $img.ResourceType "image") -}}
-  {{ partial "responsive-img.html" (dict "img" $img "widths" (slice 700 1400) "sizes" "(max-width: 44rem) calc(100vw - 2rem), 42rem" "alt" $alt "title" (.Get "title")) }}
+  {{ partial "responsive-img.html" (dict "img" $img "widths" (slice 700 1400) "sizes" "(max-width: 39rem) calc(100vw - 3rem), 36rem" "alt" $alt "title" (.Get "title")) }}
   {{- else -}}
   <img src="{{ $src }}" alt="{{ $alt }}"{{ with .Get "title" }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
   {{- end -}}

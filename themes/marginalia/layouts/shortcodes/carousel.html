@@ -90,7 +90,7 @@
     <ul class="carousel-track" tabindex="0">
       {{- range $i, $it := $items }}
       <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ add $i 1 }} of {{ $n }}">
-        {{ partial "responsive-img.html" (dict "img" $it.img "widths" (slice 700 1400) "sizes" "(max-width: 44rem) calc(100vw - 2rem), 42rem" "alt" $it.alt) }}
+        {{ partial "responsive-img.html" (dict "img" $it.img "widths" (slice 700 1400) "sizes" "(max-width: 39rem) calc(100vw - 3rem), 36rem" "alt" $it.alt) }}
       </li>
       {{- end }}
     </ul>

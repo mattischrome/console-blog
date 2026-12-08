@@ -19,6 +19,7 @@ tags:
   - "Alabaster DePlume"
 tableOfContents: true
 hero: images/ba25hero.jpg
+hero_alt: "A collage of the ten album covers on this list, overlapping like a pile of records"
 ---
 Faced with writing about the best albums of 2025 a bit late, I figured an extra six months of perspective might help me make some decisions about which albums truly were the best of last year. 
 
@@ -30,7 +31,7 @@ So, while 2024 produced so many good albums I effectively ended up writing a top
 
 ## 10. Big Thief "Double Infinity"
 
-{{< marginfigure src="images/big-thief-double-infinity.jpg" alt="Cover of Double Infinity by Big Thief" caption="Cover of Double Infinity by Big Thief" >}}
+{{< marginfigure src="images/big-thief-double-infinity.jpg" alt="Cover of Double Infinity by Big Thief" >}}
 
 Big Thief and its members are fast becoming a few of my favourite acts. I think I mentioned in my review of [Adrienne Lenker's "Bright Future" album last year](https://mattischrome.com/posts/2024-albums-04-adrianne-lenker-bright-future/), Big Thief's previous double album "Dragon New Warm Mountain I Believe In You" has been one of my favourites of the past five years.
 
@@ -44,7 +45,7 @@ While almost every song on "Dragon..." felt like a gem mined out of a rich creat
 
 ## 9. Jefre Cantu-Ledesma "Gift Songs"
 
-{{< marginfigure src="./images/jefre-cantu-ledesma-gift-songs.jpg" alt="Cover of 'Gift Songs' by Jefre Cantu-Ledesma" caption="Cover of 'Gift Songs' by Jefre Cantu-Ledesma" >}}
+{{< marginfigure src="./images/jefre-cantu-ledesma-gift-songs.jpg" alt="Cover of 'Gift Songs' by Jefre Cantu-Ledesma" >}}
 
 Unlike the Big Thief album, "Gift Songs" is entirely improvised. Comprised of five pieces ranging from three to eighteen minutes long, all of which involve pianos, bass and subtle drums. Right from the off, it's completely compelling even if it never fully resolves into a coherent recognisable form. It feels more like generative music that has been produced according to rules, which is still possible to perform, though these days you'd expect it to be generated with computers, synths, or tape loops. 
 
@@ -58,7 +59,7 @@ If you followed my recommendation of the [Total Blue](https://mattischrome.com/p
 
 ## 8. Panda Bear "Sinister Grift"
 
-{{< marginfigure src="./images/panda-bear-sinister-grift.jpg" alt="Cover of 'Sinister Grift' by Panda Bear" caption="Cover of 'Sinister Grift' by Panda Bear" >}}
+{{< marginfigure src="./images/panda-bear-sinister-grift.jpg" alt="Cover of 'Sinister Grift' by Panda Bear" >}}
 
 Much as I loved Panda Bear and Sonic Boom's 2022 album "Reset", I was put off of "Sinister Grift" when I read in reviews that it was a break-up album. That said, when I got around to listening to it, I didn't find that many moments to be that maudlin. The sadness and weight that hangs over some of the songs (like "Venom's In") feels more like rueing the passing of a summer's day rather than lamenting a lost love. It feels quite subtle.
 
@@ -68,7 +69,7 @@ It's a good album to listen to while waiting for more Animal Collective records 
 
 ## 7. Black Country New Road "Forever How Long"
 
-{{< marginfigure src="./images/Black-Country-New-Road.jpg" alt="Cover of 'Forever How Long' by Black Country New Road" caption="Cover of 'Forever How Long' by Black Country New Road" >}}
+{{< marginfigure src="./images/Black-Country-New-Road.jpg" alt="Cover of 'Forever How Long' by Black Country New Road" >}}
 
 BCNR have had an interesting and restless career as a band, involving losing a lead singer and several changes of direction. Though I was drawn in by some of this lore, I was mostly attracted by the singles. I've only heard this album and haven't felt the urge to explore their past work off the back of it. I don't mean that in a snarky way, it's clear that the band must now be in something close to its final form.
 
@@ -80,7 +81,7 @@ In fact, writing this review makes me realise I need to listen to it even more. 
 
 ## 6. Ora The Molecule "Dance Therapy"
 
-{{< marginfigure src="./images/ora-the-molecule-dance-therapy.jpg" alt="Cover of 'Dance Therapy' by Ora the Molecule" caption="Cover of 'Dance Therapy' by Ora the Molecule" >}}
+{{< marginfigure src="./images/ora-the-molecule-dance-therapy.jpg" alt="Cover of 'Dance Therapy' by Ora the Molecule" >}}
 
 Ora The Molecule came to my attention when Tim Sweeney included two of her songs across three successive Beats In Space mixes. When "Dance Therapy" came out, she also did [a Beats In Space mix](https://www.beatsinspace.net/djs/ora-the-molecule) that was crammed full of interesting electronic music, some of which was known to me and some of which was new and exciting.
 
@@ -90,7 +91,7 @@ While that sounds rather heavy, it's actually a fun album crammed full of dancea
 
 ## 5. Idlewild, "Idlewild"
 
-{{< marginfigure src="./images/idlewild-idlewild.jpg" alt="Cover of 'Idlewild' by Idlewild" caption="Cover of 'Idlewild' by Idlewild" >}}
+{{< marginfigure src="./images/idlewild-idlewild.jpg" alt="Cover of 'Idlewild' by Idlewild" >}}
 
 While perhaps this self-titled album doesn't quite roar back to the heights of "Hope is Important" or ["100 Broken Windows"](https://mattischrome.com/posts/understated-classics-7/), it nonetheless represents a decent victory lap several years after disappearing following a series of rather banal self-funded albums. I admired what they tried to do, but for all their experimentation, something dropped off after their excellent "Make Another World" album in 2007. 
 
@@ -100,7 +101,7 @@ You always feel seen and loved by an Idlewild song, and these are no different. 
 
 ## 4. Kassian, "Channels" / "Channels Remixed"
 
-{{< marginfigure src="./images/Kassian-Channels.jpg" alt="Cover of 'Channels' by Kassian" caption="Cover of 'Channels' by Kassian" >}}
+{{< marginfigure src="./images/Kassian-Channels.jpg" alt="Cover of 'Channels' by Kassian" >}}
 
 Channels is a beautiful album. It's reminiscent of other classic dance albums in my collections like "Nothing is Still" by Leon Vynehall or Oxia's "Time In Mind". 
 
@@ -111,7 +112,7 @@ About six months after Channels was released the band released a remix album, th
 
 ## 3. DJ Koze, "Music Can Hear Us"
 
-{{< marginfigure src="./images/dj-koze-music-can-hear-us.jpg" alt="Cover of 'Music Can Hear Us' by DJ Koze" caption="Cover of 'Music Can Hear Us' by DJ Koze" >}}
+{{< marginfigure src="./images/dj-koze-music-can-hear-us.jpg" alt="Cover of 'Music Can Hear Us' by DJ Koze" >}}
 
 I've appreciated DJ Koze for a long time, especially when his tracks turned up at pivotal points in mixes. He just has this magical way of building tracks. But until now his albums have left me a bit cold. I couldn't really get into "Knock Knock" and his excellent production on Róisín Murphy's "Hit Parade" was perhaps undermined by the weakness of some of the songs: they were fussy arrangements that never seemed to get going. 
 
@@ -125,7 +126,7 @@ The collaboration with [Sofia Kourtesis](https://mattischrome.com/posts/2023-alb
 
 ## 2. Brian Dunne, "Clams Casino"
 
-{{< marginfigure src="./images/Brian-Dunne-Clams-Casino.jpg" alt="Cover of 'Clams Casino' by Brian Dunne" caption="Cover of 'Clams Casino' by Brian Dunne" >}}
+{{< marginfigure src="./images/Brian-Dunne-Clams-Casino.jpg" alt="Cover of 'Clams Casino' by Brian Dunne" >}}
 
 Sometimes you read a review of an album and think "hmmmm I'm going to like that". So it was with Brian Dunne's "Clams Casino". I think I was also drawn to it because it shares its title with a song by Cassandra Jenkins. 
 
@@ -136,7 +137,7 @@ Some of the songs are devastating. "I Watched The Light Go" is about seeing cont
 There's definitely some salt in the sugar, but overall this is an exuberant collection of well-written earworms, that have really gotten into my head. 
 
 ## 1. Alabaster DePlume, "A Blade Because a Blade is Whole"
-{{< marginfigure src="./images/Alabaster-DePlume-A-Blade.jpg" alt="Cover of 'A Blade Because a Blade is Whole' by Alabaster DePlume" caption="Cover of 'A Blade Because a Blade is Whole' by Alabaster DePlume" >}}
+{{< marginfigure src="./images/Alabaster-DePlume-A-Blade.jpg" alt="Cover of 'A Blade Because a Blade is Whole' by Alabaster DePlume" >}}
 
 I've learned that there are two types of people in this world: those that like jazz and those that don't. I've realised that I'm one of the types of people who does. Every now and then, a record like this comes along and I love it. 
 

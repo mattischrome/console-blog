@@ -31,7 +31,7 @@
     {{- with .PlainText }} aria-label="{{ . }}"{{ end }}
     {{- with .Title }} title="{{ . }}"{{ end }}></video>
 {{- else if and $img (eq $img.ResourceType "image") -}}
-  {{ partial "responsive-img.html" (dict "img" $img "widths" (slice 700 1400) "sizes" "(max-width: 44rem) calc(100vw - 2rem), 42rem" "alt" .PlainText "title" .Title) }}
+  {{ partial "responsive-img.html" (dict "img" $img "widths" (slice 700 1400) "sizes" "(max-width: 39rem) calc(100vw - 3rem), 36rem" "alt" .PlainText "title" .Title) }}
 {{- else -}}
   <img src="{{ .Destination | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" decoding="async">
 {{- end -}}

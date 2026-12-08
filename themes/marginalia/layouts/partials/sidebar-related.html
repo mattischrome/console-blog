@@ -33,7 +33,7 @@
     {{ range . }}
     <li class="{{ partial "category-class.html" . }}">
       <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan" }}</time>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (cond (eq .Date.Year now.Year) "2 Jan" "2 Jan 2006") }}</time>
     </li>
     {{ end }}
   </ul>

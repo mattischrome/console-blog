@@ -4,20 +4,19 @@
   Usage (src is relative to the post bundle, images live in images/):
     {{< marginfigure src="images/sketch.jpg" alt="A pencil sketch" caption="Drawn on the train." >}}
 
-  On narrow screens the ⊕ symbol toggles the figure inline.
+  Wide screens: the figure floats into the margin lane. Narrow screens: it
+  floats right inside the text column at a reduced size, always visible
+  (figures are content, unlike text notes, so there is no toggle).
   The <x-margin> wrapper (an unstyled inline custom element) lets
   partials/plain-summary.html drop this from card summaries and meta
   descriptions.
 */ -}}
-{{- $id := printf "mf-%s-%d" (.Page.File.ContentBaseName | urlize) .Ordinal -}}
 {{- $img := .Page.Resources.Get (.Get "src") -}}
-<x-margin><label for="{{ $id }}" class="margin-toggle" aria-hidden="true">&#8853;</label>
-<input type="checkbox" id="{{ $id }}" class="margin-toggle">
-<span class="marginnote margin-figure">
+<x-margin><span class="margin-figure">
   {{- if $img -}}
-  {{- /* 15rem in the margin on wide screens; full text width when toggled
-         inline on narrow ones */ -}}
-  {{ partial "responsive-img.html" (dict "img" $img "widths" (slice 320 640 1000) "sizes" "(min-width: 72rem) 15rem, calc(100vw - 2rem)" "alt" (.Get "alt" | default "")) }}
+  {{- /* 15rem in the margin on wide screens; at most 11rem as an inline
+         float on narrow ones */ -}}
+  {{ partial "responsive-img.html" (dict "img" $img "widths" (slice 320 640 1000) "sizes" "(min-width: 58rem) 15rem, 11rem" "alt" (.Get "alt" | default "")) }}
   {{- else -}}
   <em>Image not found: {{ .Get "src" }}</em>
   {{- end -}}

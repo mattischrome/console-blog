@@ -5,12 +5,15 @@
   Usage:
     {{< marginnote >}}A loose thought that belongs nearby.{{< /marginnote >}}
 
-  On narrow screens the ⊕ symbol toggles the note inline (no JavaScript).
+  On narrow screens a "⊕ note" toggle opens the note inline (no JavaScript).
+  The checkbox is visually hidden but focusable, with its own name, so the
+  note can be opened from the keyboard and by screen readers; the visible
+  label is a mouse/touch target only (aria-hidden, to avoid a double name).
   The <x-margin> wrapper (an unstyled inline custom element) lets
   partials/plain-summary.html drop this from card summaries and meta
   descriptions.
 */ -}}
 {{- $id := printf "mn-%s-%d" (.Page.File.ContentBaseName | urlize) .Ordinal -}}
-<x-margin><label for="{{ $id }}" class="margin-toggle" aria-hidden="true">&#8853;</label>
-<input type="checkbox" id="{{ $id }}" class="margin-toggle">
+<x-margin><label for="{{ $id }}" class="margin-toggle" aria-hidden="true"><span class="toggle-text">note</span></label>
+<input type="checkbox" id="{{ $id }}" class="margin-toggle" aria-label="Show margin note">
 <span class="marginnote">{{ .Inner | .Page.RenderString }}</span></x-margin>

@@ -14,9 +14,12 @@
   Site-level partials override / sit alongside theme ones automatically.
 */ -}}
 <aside class="sidebars">
-  {{- /* the post's TOC heads the rail on wide screens (hidden otherwise —
-         an inline copy sits below the hero instead; see toc.html) */ -}}
-  {{ partial "toc.html" (dict "page" . "placement" "rail") }}
-  {{ partial "sidebar-recent.html" . }}
+  {{- /* The post's TOC heads the rail on wide screens (hidden otherwise —
+         an inline copy sits in the post instead; see toc.html). It gets a
+         wrapper that fills the rail down to the boxes, so the TOC can stay
+         sticky through the whole read while Similar / Recent wait at the
+         bottom, level with the end of the post (section 9 of main.css). */ -}}
+  {{ with partial "toc.html" (dict "page" . "placement" "rail") }}<div class="toc-rail-wrap">{{ . }}</div>{{ end }}
   {{ partial "sidebar-related.html" . }}
+  {{ partial "sidebar-recent.html" . }}
 </aside>

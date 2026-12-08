@@ -43,7 +43,8 @@
 
   /* Single-post metrics (the Tufte layout depends on these three):
      content column + gutter + margin column = article width               */
-  --content-w: 42rem;      /* measure of the running text                  */
+  --content-w: 36rem;      /* measure of the running text: ~72 characters
+                              of Charter at the 1.125rem post size        */
   --margin-w: 15rem;       /* width of the sidenote margin                 */
   --margin-gap: 2.5rem;    /* gutter between text and margin               */
 
@@ -264,7 +265,7 @@ hr { border: 0; border-top: 2px dashed var(--line); margin: 2.5rem 0; }
   color: var(--ink);
   text-decoration: none;
   border-bottom: 3px solid transparent;
-  padding-bottom: 2px;
+  padding: 0.2rem 0 2px;          /* ≥ 24px tall tap target */
 }
 .site-nav a:hover,
 .site-nav a[aria-current="page"] { border-bottom-color: var(--cat); }
@@ -598,6 +599,36 @@ figcaption {
 }
 
 .post-content { counter-reset: sidenote-counter; }
+/* Post text is a touch larger than the UI from 40rem up: with the 36rem
+   column that keeps the measure at about 72 characters. */
+@media (min-width: 40rem) {
+  .post-content { font-size: 1.125rem; }
+}
+/* No single word stranded on a paragraph's last line */
+.post-content p, .post-content li { text-wrap: pretty; }
+
+/* Post footer (single-article.html): an end mark in the category colour,
+   then "Filed under" and the full tag list. */
+.post-footer {
+  max-width: var(--content-w);
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1.5px dashed var(--line);
+  position: relative;
+}
+.end-mark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0.9rem;
+  height: 0.9rem;
+  translate: 0 -50%;
+  border-radius: 999px;
+  background: var(--cat);
+  border: 2px solid var(--ink);
+}
+.post-footer .post-meta { padding-top: 0.25rem; }
+.filed-under { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; }
 .post-content h2 { font-size: 1.6rem; margin-top: 2.5rem; }
 .post-content h3 { font-size: 1.25rem; margin-top: 2rem; }
 .post-content figure { margin: 2rem 0; }
@@ -721,12 +752,29 @@ figcaption {
 /* --------------------------------------------------------------------------
    8. TUFTE SIDENOTES, MARGIN NOTES, MARGIN FIGURES, TOC
    --------------------------------------------------------------------------
-   Wide screens (≥ 72rem): notes float right out of the text column into the
-   margin. Narrow screens: notes hide behind a toggle (checkbox + label, no
-   JavaScript) and open inline. The pattern follows tufte-css.              */
+   Wide screens (≥ 58rem, when the article's text column + gutter + margin
+   lane fits): notes and figures float right out of the text column into the
+   margin. Narrow screens: text notes hide behind a toggle (checkbox + label,
+   no JavaScript) and open inline; margin figures are content, so they stay
+   visible as a small float inside the text. The pattern follows tufte-css.
 
-/* the checkbox itself is never visible */
-input.margin-toggle { display: none; }
+   Toggle accessibility: the checkbox is visually hidden but stays in the
+   tab order with its own aria-label ("Show note"), so keyboard and screen-
+   reader users can open notes. The visible label is aria-hidden (a pointer
+   target only) and shows the checkbox's focus ring via :has().           */
+
+/* visually hidden, still focusable (narrow screens only — see below) */
+input.margin-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
 
 /* numbering: the in-text label increments the counter and shows it…        */
 .sidenote-number { counter-increment: sidenote-counter; }
@@ -752,12 +800,15 @@ input.margin-toggle { display: none; }
   color: var(--ink-soft);
 }
 
+.margin-figure { display: block; }
 .margin-figure img { border: 1.5px solid var(--line); border-radius: 8px; }
 .margin-caption { display: block; font-family: var(--font-meta); font-size: 0.72rem; margin-top: 0.35rem; }
 
 /* ---- wide screens: float into the margin -------------------------------- */
-@media (min-width: 72rem) {
-  /* the ⊕ toggle label is only for narrow screens */
+@media (min-width: 58rem) {
+  /* notes are always visible here, so the toggles leave the tab order and
+     the "⊕ note" label goes; sidenote numbers stay as plain markers */
+  input.margin-toggle { display: none; }
   label.margin-toggle:not(.sidenote-number) { display: none; }
 
   .sidenote, .marginnote, .margin-figure {
@@ -804,36 +855,49 @@ input.margin-toggle { display: none; }
   color: var(--cat-deep);
 }
 .toc ul { margin: 0; padding-left: 1.1rem; }
-.toc li { margin: 0.25rem 0; }
-.toc a { color: var(--ink); text-decoration: none; }
+.toc li { margin: 0; }
+.toc a { display: block; padding-block: 0.2rem; color: var(--ink); text-decoration: none; }
+/* the section being read (assets/js/toc-current.js, rail only) */
+.toc a[aria-current] { color: var(--cat-deep); font-weight: 700; }
+.toc li:has(> a[aria-current])::marker { color: var(--cat); }
 .toc a:hover { color: var(--cat-deep); text-decoration: underline; }
 
 /* "back to top" arrows on headings of posts with a TOC
-   (see _default/_markup/render-heading.html)                              */
+   (see _default/_markup/render-heading.html). The arrow follows the
+   heading inside a .heading-row, so it is not part of the heading's name. */
+.heading-row {
+  display: flex;
+  align-items: last baseline;     /* the arrow follows a wrapped heading's last line */
+  gap: 0.35rem;
+}
+.heading-row > :is(h2, h3) { flex: 0 1 auto; }
 .back-to-top {
-  display: inline-block;
-  margin-left: 0.4em;
-  font-family: var(--font-meta);
-  font-size: 0.6em;
-  font-weight: 400;
-  vertical-align: middle;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.75rem;
+  min-height: 1.75rem;              /* 28px tap target */
+  border-radius: 8px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
   color: var(--ink-soft);
   text-decoration: none;
-  opacity: 0.55;
-  transition: opacity 120ms ease, color 120ms ease, transform 120ms ease;
+  transition: color 120ms ease, transform 120ms ease, background-color 120ms ease;
 }
-h2:hover .back-to-top,
-h3:hover .back-to-top,
-.back-to-top:focus-visible { opacity: 1; }
-.back-to-top:hover { color: var(--cat-deep); transform: translateY(-2px); }
+.back-to-top:hover {
+  color: var(--cat-deep);
+  background: color-mix(in srgb, var(--cat) 14%, transparent);
+  transform: translateY(-2px);
+}
 
 /* Which copy shows (see partials/toc.html): the inline one sits below the
    hero whenever the sidebars are stacked after the content; once the
-   sidebars become a right-hand rail (≥ 96rem, section 9) the rail copy
+   sidebars become a right-hand rail (≥ 80rem, section 9) the rail copy
    heads that stack instead, ahead of Recent / Similar posts.             */
 .toc-inline { margin: 0 0 2rem; }
 .toc-rail { display: none; }
-@media (min-width: 96rem) {
+@media (min-width: 80rem) {
   .toc-inline { display: none; }
   .toc-rail {
     display: block;
@@ -844,27 +908,50 @@ h3:hover .back-to-top,
     padding: 1rem 1.2rem 1.1rem;
     /* the rail is sticky, so a long TOC scrolls within itself rather than
        pushing Recent / Similar posts off the bottom of the screen          */
-    max-height: 55vh;
+    max-height: calc(100vh - 4rem);
     overflow-y: auto;
   }
 }
 
 /* ---- narrow screens: toggle the notes inline ----------------------------- */
-@media (max-width: 71.99rem) {
-  label.margin-toggle:not(.sidenote-number) {
-    display: inline;
+@media (max-width: 57.99rem) {
+  /* Margin figures: a small float at the right of the text, always shown.
+     Shortcodes sit in their own paragraph, so the figure tops the
+     following text, which wraps around it. */
+  .margin-figure {
+    float: right;
+    clear: right;
+    width: min(38%, 11rem);
+    margin: 0.35rem 0 0.75rem 1.25rem;
+  }
+  .margin-figure img { width: 100%; }
+
+  /* Text-note toggles. The mono "⊕ note" label (⊖ when open) and the
+     sidenote number get a padded hit area of about 44px tall, with
+     negative margins so the line's height doesn't change. */
+  label.margin-toggle {
     cursor: pointer;
     color: var(--cat-deep);
+    border-radius: 6px;
+    padding: 0.7rem 0.35rem;
+    margin: -0.7rem -0.1rem;
   }
-  label.sidenote-number { cursor: pointer; }
+  label.margin-toggle:not(.sidenote-number) {
+    font-family: var(--font-meta);
+    font-size: 0.78rem;
+    white-space: nowrap;
+  }
+  label.margin-toggle:not(.sidenote-number)::before { content: "⊕\00a0"; }
+  label.margin-toggle:not(.sidenote-number):has(+ input:checked)::before { content: "⊖\00a0"; }
+  label.margin-toggle:has(+ input:focus-visible) {
+    outline: 3px solid var(--cat);
+    outline-offset: -0.45rem;
+  }
 
-  .sidenote, .marginnote, .margin-figure { display: none; }
+  .sidenote, .marginnote { display: none; }
   .margin-toggle:checked + .sidenote,
-  .margin-toggle:checked + .marginnote,
-  .margin-toggle:checked + .margin-figure {
+  .margin-toggle:checked + .marginnote {
     display: block;
-    float: none;
-    width: auto;
     margin: 0.8rem 0 0.8rem 1.5rem;
     padding-left: 1rem;
     border-left: 3px solid var(--cat);
@@ -912,10 +999,24 @@ h3:hover .back-to-top,
 .sidebar-box li a:hover { color: var(--cat-deep); text-decoration: underline; }
 .sidebar-box li time { font-family: var(--font-meta); font-size: 0.72rem; color: var(--ink-soft); }
 
-/* On wide screens the sidebars become a sticky right-hand rail.
-   (Below this width they stack under the post — still present, just not
-   beside it.) 96rem ≈ article (59.5rem) + gap + rail (16rem) + page pad.   */
-@media (min-width: 96rem) {
+/* Below the rail breakpoint the boxes stack under the post: kept to the
+   article's width, side by side where there is room. */
+@media (max-width: 79.99rem) {
+  .sidebars {
+    max-width: calc(var(--content-w) + var(--margin-gap) + var(--margin-w));
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    align-items: start;
+  }
+}
+
+/* On wide screens the sidebars become a right-hand rail.
+   80rem ≈ article (53.5rem) + gap (3rem) + rail (16rem) + page padding.
+   • Posts with a TOC: the rail stretches the full height of the post; the
+     TOC sits in a wrapper that fills it down to the boxes and is sticky
+     inside it, so it stays in view for the whole read. Similar and Recent
+     sit at the bottom, level with the end of the post.
+   • Posts without a TOC: the whole stack is sticky, as it is short.      */
+@media (min-width: 80rem) {
   .post-wrap {
     grid-template-columns: minmax(0, calc(var(--content-w) + var(--margin-gap) + var(--margin-w))) 16rem;
     column-gap: 3rem;
@@ -924,6 +1025,15 @@ h3:hover .back-to-top,
   .post { grid-column: 1; }
   .post-pager { grid-column: 1; grid-row: 2; }
   .sidebars { grid-column: 2; grid-row: 1 / span 2; position: sticky; top: 2rem; }
+  .sidebars:has(.toc-rail-wrap) {
+    position: static;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+  .toc-rail-wrap { flex: 1 0 auto; }
+  .toc-rail-wrap .toc-rail { position: sticky; top: 2rem; }
 }
 
 /* --------------------------------------------------------------------------
@@ -954,6 +1064,16 @@ h3:hover .back-to-top,
 }
 .post-pager a:hover { transform: translate(-1px, -1px); box-shadow: 6px 6px 0 var(--cat); }
 .post-pager .pager-older { margin-left: auto; text-align: right; }
+.pager-label {
+  display: block;
+  font-family: var(--font-meta);
+  font-size: 0.72rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+.pager-title { display: block; }
 
 /* --------------------------------------------------------------------------
    11. TAGS A–Z PAGE + CATEGORIES PAGE
@@ -1126,6 +1246,12 @@ h3:hover .back-to-top,
   z-index: 10;
 }
 .skip-link:focus { left: 0; }
+.skip-toc-rail { display: none; }
+@media (min-width: 80rem) {
+  .skip-toc-inline { display: none; }
+  .skip-toc-rail { display: block; }
+}
+.toc-rail:focus { outline: none; }
 
 :focus-visible { outline: 3px solid var(--cat); outline-offset: 2px; }
 

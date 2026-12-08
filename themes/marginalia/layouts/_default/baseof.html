@@ -13,6 +13,15 @@
 {{- /* cat-… class puts the right --cat colour in scope for the whole page */ -}}
 <body class="{{ partial "category-class.html" . }} kind-{{ .Kind }}{{ with .Layout }} layout-{{ . }}{{ end }}">
   <a class="skip-link" href="#main">Skip to content</a>
+  {{- /* Posts with a TOC: a second skip link to it. Two versions, because
+         the visible TOC is inline below 80rem and in the side rail above;
+         CSS shows the one that matches (display:none takes the other out
+         of the tab order). */ -}}
+  {{- $hasToc := and .IsPage (or .Params.toc .Params.tableOfContents) .TableOfContents }}
+  {{- if $hasToc }}
+  <a class="skip-link skip-toc skip-toc-inline" href="#TableOfContents">Skip to contents</a>
+  <a class="skip-link skip-toc skip-toc-rail" href="#toc-rail">Skip to contents</a>
+  {{- end }}
   {{ partial "site-header.html" . }}
   <main id="main">
     {{ block "main" . }}{{ end }}
@@ -28,6 +37,12 @@
   {{- end }}
   {{- /* Buttons for the carousel shortcode, which sets this flag while the
          content renders (inside "main", above). */ -}}
+  {{- /* "You are here" marker for the TOC rail (progressive enhancement) */ -}}
+  {{- if $hasToc }}
+  {{- with resources.Get "js/toc-current.js" | minify }}
+  <script>{{ .Content | safeJS }}</script>
+  {{- end }}
+  {{- end }}
   {{- if .Store.Get "hasCarousel" }}
   {{- with resources.Get "js/carousel.js" | minify }}
   <script>{{ .Content | safeJS }}</script>

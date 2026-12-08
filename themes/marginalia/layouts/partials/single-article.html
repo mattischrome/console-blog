@@ -30,7 +30,7 @@
       <h1>{{ $p.Title }}</h1>
       {{- /* kept out of the search index so excerpts start with the post
              itself; the tags are re-added, hidden, after the content */ -}}
-      <div data-pagefind-ignore>{{ partial "post-meta.html" $p }}</div>
+      <div data-pagefind-ignore>{{ partial "post-meta.html" (dict "page" $p "tags" false) }}</div>
     </header>
 
     {{- /* Hero image on the single page: full colour, no tint (brief). For
@@ -41,7 +41,7 @@
         {{- /* the hero is usually the page's largest paint, so load it
                eagerly and first. Photo layout runs full-width. */ -}}
         {{- $widths := cond (eq $variant "photo") (slice 1000 1600 2400) (slice 700 1400) -}}
-        {{- $sizes := cond (eq $variant "photo") "100vw" "(max-width: 44rem) calc(100vw - 2rem), 42rem" -}}
+        {{- $sizes := cond (eq $variant "photo") "100vw" "(max-width: 39rem) calc(100vw - 3rem), 36rem" -}}
         {{ partial "responsive-img.html" (dict "img" . "widths" $widths "sizes" $sizes "alt" ($p.Params.hero_alt | default $p.Title) "loading" "eager" "fetchpriority" "high" "attrs" (dict "data-pagefind-meta" "image[src], image_alt[alt]")) }}
         {{ with $p.Params.hero_caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
       </figure>
@@ -49,13 +49,32 @@
     {{ end }}
 
     <div class="post-content">
-      {{- /* Table of contents (see toc.html): this inline copy shows below the
-             hero whenever the sidebars sit after the content; on wide
-             screens a second copy heads the sidebar rail instead. */ -}}
-      {{ partial "toc.html" (dict "page" $p "placement" "inline") }}
-      {{ $p.Content }}
+      {{- /* Table of contents (see toc.html): this inline copy shows whenever
+             the sidebars sit after the content; on wide screens a second
+             copy heads the sidebar rail instead. It goes just before the
+             first h2, so the post's own introduction comes first. With no
+             h2 (or no TOC) the content is printed unchanged. */ -}}
+      {{- $content := string $p.Content -}}
+      {{- with partial "toc.html" (dict "page" $p "placement" "inline") -}}
+        {{- $toc := replace (string .) "$" "$$" -}}
+        {{- /* the first h2, or the .heading-row wrapping it (render-heading.html) */ -}}
+        {{- $first := `(<div class="heading-row heading-row-2">|<h2[ >])` -}}
+        {{- if findRE $first $content 1 -}}
+          {{- $content = replaceRE (printf `(?s)^(.*?)%s` $first) (printf "${1}%s${2}" $toc) $content 1 -}}
+        {{- else -}}
+          {{- $content = printf "%s%s" (string .) $content -}}
+        {{- end -}}
+      {{- end }}
+      {{ $content | safeHTML }}
       {{ with $p.Params.tags }}<p class="visually-hidden" aria-hidden="true">{{ delimit . ", " }}</p>{{ end }}
     </div>
+
+    {{- /* Post footer: a small end mark in the category colour closes the
+           piece, then the full tag list ("Filed under …") as onward links. */ -}}
+    <footer class="post-footer" data-pagefind-ignore>
+      <span class="end-mark" aria-hidden="true"></span>
+      {{ partial "post-meta.html" (dict "page" $p "dateline" false) }}
+    </footer>
   </article>
 
   {{- /* Previous / next post in the section. Hugo's Next = the newer post,
@@ -63,10 +82,10 @@
   {{ if or $p.NextInSection $p.PrevInSection }}
   <nav class="post-pager" aria-label="More posts">
     {{ with $p.NextInSection }}
-    <a class="pager-newer" href="{{ .RelPermalink }}" rel="prev">&larr; <span>{{ .Title }}</span></a>
+    <a class="pager-newer" href="{{ .RelPermalink }}" rel="prev"><span class="pager-label">&larr; Newer</span> <span class="pager-title">{{ .Title }}</span></a>
     {{ end }}
     {{ with $p.PrevInSection }}
-    <a class="pager-older" href="{{ .RelPermalink }}" rel="next"><span>{{ .Title }}</span> &rarr;</a>
+    <a class="pager-older" href="{{ .RelPermalink }}" rel="next"><span class="pager-label">Older &rarr;</span> <span class="pager-title">{{ .Title }}</span></a>
     {{ end }}
   </nav>
   {{ end }}

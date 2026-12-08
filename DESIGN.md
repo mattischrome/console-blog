@@ -95,7 +95,7 @@ spacing:
   card-inset: "1rem"
   grid-gap: "2.25rem"
   margin-gap: "2.5rem"
-  content-w: "42rem"
+  content-w: "36rem"
   content-w-short: "36rem"
   margin-w: "15rem"
   rail-w: "16rem"
@@ -177,7 +177,7 @@ The system explicitly rejects three looks: the generic Medium/Substack minimal-w
 - Sticker cards: 2px ink outline, 14px corners, hard offset shadow in `--cat`, slight alternating tilt.
 - One category colour per page, set by the post's first category, with a bright `--cat` for decoration and a darker `--cat-deep` for text.
 - Three type voices: a rounded sans for display, Charter-style serif for reading, monospace for metadata.
-- A Tufte reading column (42rem) with a 15rem margin lane for notes and figures.
+- A Tufte reading column (36rem, about 72 characters) with a 15rem margin lane for notes and figures.
 - Flat paper with no gradients and no blur. All depth comes from offset shadows in solid colour.
 - Light and dark themes through `light-dark()`, following the system setting with a manual toggle.
 
@@ -218,7 +218,7 @@ The category family, with each colour's character: Music, hot magenta; Books, am
 - **Display** (700, 2.4rem, 1.2): post titles. 2.2rem on list headers, 2rem on short posts, 1.7rem on short posts on phones.
 - **Headline** (700, 1.6rem, 1.2): in-post h2. The site title uses the same size at weight 800.
 - **Title** (700, 1.25rem, 1.2): card titles and in-post h3. Photo cards drop to 600 at 1.15rem.
-- **Body** (400, 1.0625rem ≈17px, 1.65): running text, capped at a 42rem measure. Short posts set it at 1.22rem; photo posts at 1.1rem in soft ink.
+- **Body** (400, 1.0625rem ≈17px, 1.65): running text. Post text steps up to 1.125rem from 40rem, capped at a 36rem measure (about 72 characters). Short posts set it at 1.22rem; photo posts at 1.1rem in soft ink.
 - **Sidenote** (400, 0.85rem, 1.5): margin notes in soft ink.
 - **Label** (mono, 0.72–0.85rem): metadata rows, captions, counts and the footer. Chips and box titles are uppercase with 0.08–0.1em tracking.
 
@@ -233,9 +233,9 @@ The page container is `min(100% − 3rem, 76rem)`, centred, and shared by the he
 
 **Listings:** a card grid with `auto-fill` columns at 17rem minimum and 2.25rem gaps. Where the browser supports it the grid upgrades to native masonry (`display: grid-lanes`). Elsewhere a small polyfill places cards on 4px rows, and without JS it stays a plain aligned grid. Pages hold 12 cards and use a truncated pager.
 
-**Single posts:** the article is the text column (42rem) plus a 2.5rem gutter plus a 15rem margin lane. At 72rem and wider, sidenotes, margin notes and margin figures float into that lane. Below 72rem they hide behind a checkbox toggle and open inline with a category-coloured left rule. At 96rem and wider, the sidebars (TOC, Recent, Similar) become a sticky 16rem right rail; below that they stack under the post.
+**Single posts:** the article is the text column (36rem) plus a 2.5rem gutter plus a 15rem margin lane. At 58rem and wider, sidenotes, margin notes and margin figures float into that lane. Below 58rem, text notes hide behind a focusable checkbox toggle and open inline with a category-coloured left rule; margin figures stay visible as a small right float in the text. The inline TOC sits before the first h2, after the introduction. At 80rem and wider, the sidebars become a 16rem right rail: on posts with a TOC, the TOC stays sticky for the whole read and Similar, then Recent, sit at the bottom level with the end of the post; below 80rem the boxes stack under the post at article width. Posts end with a post footer: a category-coloured end mark on a dashed rule, then "Filed under" and the full tag list (the header shows date and reading time only).
 
-**Breakpoints:** 40rem (header wraps; short-post padding shrinks), 64rem (tag letter strip on one row), 72rem (margin lane on), 96rem (sidebar rail on).
+**Breakpoints:** 40rem (header wraps; short-post padding shrinks; post text 1.125rem), 58rem (margin lane on), 64rem (tag letter strip on one row), 80rem (sidebar rail on).
 
 **Rhythm:** sections breathe at 2–2.5rem, cards keep a 1rem inner inset, and headings open with 2–2.5rem of space above.
 
@@ -289,7 +289,7 @@ Corners are friendly but firm: 14px for cards, sidebar boxes and the short-post 
 - Rounded sans, weight 600, 1rem, in ink with no underline. A 3px `--cat` bottom border marks hover and the current page. On phones the nav wraps onto its own row and the toggle moves up beside the title.
 
 ### Margin Notes
-- Sidenotes are numbered with mono superscripts in `--cat-deep`, repeated in the margin. On narrow screens a ⊕-style toggle opens each note inline, behind a 3px `--cat` left rule. Margin figures have 8px corners and a mono caption.
+- Sidenotes are numbered with mono superscripts in `--cat-deep`, repeated in the margin. On narrow screens a mono "⊕ note" toggle (⊖ when open; the sidenote number for sidenotes) opens each note inline, behind a 3px `--cat` left rule; the checkbox is visually hidden but focusable and named "Show note". Margin figures have 8px corners and an optional mono caption.
 
 ### Short-Post Note Card
 - The whole post sits on one big sticker: no tilt (so the text stays crisp), a 36rem column, 1.22rem type, an 8px shadow, and a drop cap in `--cat-deep` when the post opens with a plain paragraph.
@@ -300,7 +300,7 @@ Corners are friendly but firm: 14px for cards, sidebar boxes and the short-post 
 - **Do** draw every new interactive or container element as a sticker: 2px `var(--ink)` outline, card surface, hard `Npx Npx 0 var(--cat)` shadow sized by the Shadow Vocabulary.
 - **Do** use the tokens (`--paper`, `--card-bg`, `--ink`, `--ink-soft`, `--line`, `--cat`, `--cat-deep`) and never literal `white` or `#fff`, so dark mode keeps working.
 - **Do** set text in category colour only through `--cat-deep`.
-- **Do** keep long-form text calm: a 42rem measure, Charter at 1.65 line height, notes in the margin rather than in boxes inside the text.
+- **Do** keep long-form text calm: a 36rem measure (about 72 characters), Charter at 1.65 line height, notes in the margin rather than in boxes inside the text.
 - **Do** keep enhancements optional: every component must render and work without JavaScript.
 - **Do** keep the AI-disclosure caption on generated hero images (mono caption under the hero).
 - **Do** route every image through `responsive-img.html` (markdown images or `{{< figure >}}`, never raw `<img>`).
