@@ -6,6 +6,11 @@
     • more than 5      → show first + last, plus the current page with two
                          pages either side; gaps shown as ellipses.
   Prev/Next arrows appear whenever they exist.
+
+  Every listing is newest first, so each page also covers a span of months:
+  numbered links carry it in their accessible name ("Page 17: Mar – Jan
+  2023"), and a line under the pager states the current page's span, with
+  a link to the year-by-year archive when the site has one.
 */ -}}
 {{- $pag := . -}}
 {{- if gt $pag.TotalPages 1 }}
@@ -31,7 +36,7 @@
           {{- if eq $n $cur -}}
           <span class="page-num" aria-current="page">{{ $n }}</span>
           {{- else -}}
-          <a class="page-num" href="{{ .URL }}">{{ $n }}</a>
+          <a class="page-num" href="{{ .URL }}" aria-label="Page {{ $n }}: {{ partial "date-span.html" .Pages }}">{{ $n }}</a>
           {{- end -}}
         </li>
         {{- $prevShown = $n -}}
@@ -42,5 +47,9 @@
     <li><a class="page-arrow" href="{{ $pag.Next.URL }}" rel="next" aria-label="Next page">&rarr;</a></li>
     {{ end }}
   </ul>
+  <p class="pager-span">
+    Page {{ $cur }} of {{ $total }} · {{ partial "date-span.html" $pag.Pages }}
+    {{- with site.GetPage "/archive" }} · <a href="{{ .RelPermalink }}">Browse by year</a>{{ end }}
+  </p>
 </nav>
 {{- end }}

@@ -1,0 +1,12 @@
+{{- /*
+  tags-without-years.html — returns the page's tags without the spelled-out year tags
+  ("Twenty Six", "Thirteen"…) that the archetype adds to every post. They
+  repeat the post's date, so cards and the related-posts search leave them
+  out. Context: a Page. Returns a slice of tag names, in front-matter order.
+*/ -}}
+{{- $yearTag := `(?i)^(ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)( (one|two|three|four|five|six|seven|eight|nine))?)$` -}}
+{{- $tags := slice -}}
+{{- range .Params.tags -}}
+  {{- if not (findRE $yearTag .) }}{{ $tags = $tags | append . }}{{ end -}}
+{{- end -}}
+{{- return $tags -}}

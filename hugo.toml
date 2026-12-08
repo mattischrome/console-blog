@@ -13,9 +13,10 @@ theme = 'marginalia'
     target = "content/posts"
 
 [menus]
+  # No Home entry: the site title links home. Categories takes its place.
   [[menus.main]]
-    name = 'Home'
-    pageRef = '/'
+    name = 'Categories'
+    pageRef = '/categories'
     weight = 10
   [[menus.main]]
     name = 'Tags'

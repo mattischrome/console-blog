@@ -1,6 +1,7 @@
 {{- /* site-footer.html — small, quiet footer. */ -}}
 <footer class="site-footer">
   <p>© {{ now.Year }} {{ site.Title }} ·
+     {{ with site.GetPage "/archive" }}<a href="{{ .RelPermalink }}">Archive</a> ·{{ end }}
      <a href="{{ "index.xml" | relURL }}">RSS</a> ·
      Built with <a href="https://gohugo.io/">Hugo</a></p>
 </footer>

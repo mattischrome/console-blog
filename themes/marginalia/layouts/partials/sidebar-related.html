@@ -5,16 +5,12 @@
 
   Two tweaks on top of the plain `.Related` call:
     • Spelled-out year tags ("Twenty Six", "Thirteen"…) are left out of the
-      search. Every post from a given year has one, so they made all of that
-      year's posts look alike.
+      search (partials/tags-without-years.html). Every post from a given year has
+      one, so they made all of that year's posts look alike.
     • Posts already listed in the Recent box (same query as
       sidebar-recent.html) are skipped, so the two boxes don't repeat.
 */ -}}
-{{- $yearTag := `(?i)^(ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)( (one|two|three|four|five|six|seven|eight|nine))?)$` -}}
-{{- $tags := slice -}}
-{{- range .Params.tags -}}
-  {{- if not (findRE $yearTag .) }}{{ $tags = $tags | append . }}{{ end -}}
-{{- end -}}
+{{- $tags := partial "tags-without-years.html" . -}}
 {{- $cats := slice -}}
 {{- with .Params.categories }}{{ $cats = $cats | append . }}{{ end -}}
 

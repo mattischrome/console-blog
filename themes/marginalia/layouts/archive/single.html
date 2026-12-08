@@ -1,0 +1,38 @@
+{{- /*
+  archive/single.html — every post, newest first, grouped by year.
+  Used by any page with `type: archive` (content/archive/index.md).
+
+  A strip of year keys at the top jumps to each year (same sticker keys as
+  the A–Z strip on /tags/). Each post is one line: date, a dot in its
+  category colour, and the title. Built entirely at build time, no script.
+  On narrow screens each year ends with a link back up to the strip.
+*/ -}}
+{{ define "main" }}
+  {{- $posts := where site.RegularPages "Section" "posts" -}}
+  {{- $years := $posts.GroupByDate "2006" -}}
+  <header class="list-header">
+    <h1>{{ .Title }}</h1>
+    {{ with $posts }}
+    <p class="list-count">{{ len . }} posts · {{ (index . (sub (len .) 1)).Date.Year }}–{{ (index . 0).Date.Year }}</p>
+    {{ end }}
+  </header>
+
+  <nav class="letter-strip year-strip" id="years" aria-label="Jump to year">
+    {{ range $years }}<a href="#y{{ .Key }}">{{ .Key }}</a>{{ end }}
+  </nav>
+
+  {{ range $years }}
+  <section class="archive-year" aria-labelledby="y{{ .Key }}">
+    <h2 id="y{{ .Key }}">{{ .Key }} <span class="tag-count">{{ len .Pages }} {{ if eq (len .Pages) 1 }}post{{ else }}posts{{ end }}</span></h2>
+    <ul>
+      {{ range .Pages }}
+      <li class="{{ partial "category-class.html" . }}">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan" }}</time>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+      {{ end }}
+    </ul>
+    <a class="to-letters" href="#years">↑ Back to years</a>
+  </section>
+  {{ end }}
+{{ end }}

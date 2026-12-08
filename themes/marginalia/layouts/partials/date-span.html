@@ -1,0 +1,19 @@
+{{- /*
+  date-span.html — the months a list of posts covers, newest first, as a
+  short string: "Oct 2026 – Apr 2025", "Mar – Jan 2023" (same year) or
+  "Mar 2023" (same month). Context: a list of pages sorted newest first,
+  e.g. one pager's .Pages. Returns "" for an empty list.
+*/ -}}
+{{- $out := "" -}}
+{{- with . -}}
+  {{- $new := (index . 0).Date -}}
+  {{- $old := (index . (sub (len .) 1)).Date -}}
+  {{- if eq ($new.Format "2006-01") ($old.Format "2006-01") -}}
+    {{- $out = $new.Format "Jan 2006" -}}
+  {{- else if eq $new.Year $old.Year -}}
+    {{- $out = printf "%s – %s" ($new.Format "Jan") ($old.Format "Jan 2006") -}}
+  {{- else -}}
+    {{- $out = printf "%s – %s" ($new.Format "Jan 2006") ($old.Format "Jan 2006") -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

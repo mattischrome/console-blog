@@ -1,15 +1,30 @@
 {{- /*
   index.html — the home page.
-  A card grid of the 20 most recent posts (pagination.pagerSize = 20 in the
-  theme config), laid out with CSS Grid Lanes where supported and a regular
-  auto-fill grid elsewhere — see .card-grid in main.css.
+  A card grid of the latest posts (pagination.pagerSize in the site's
+  hugo.toml, 12 at present), laid out with CSS Grid Lanes where supported
+  and a regular auto-fill grid elsewhere — see .card-grid in main.css.
   Older posts flow onto /page/2/, /page/3/… via the paginator.
+
+  The h1 is a small marker line: "Latest posts" on page 1, and the page
+  number with the months it covers on later pages, so /page/17/ says when
+  it is. A link to the year-by-year archive sits beside it.
 */ -}}
 {{ define "main" }}
   {{ $posts := where site.RegularPages "Section" "posts" }}
   {{ $pag := .Paginate $posts }}
 
-  <section class="card-grid" aria-label="Recent posts">
+  <div class="page-marker">
+    <h1>
+      {{- if eq $pag.PageNumber 1 -}}
+        Latest posts
+      {{- else -}}
+        Page {{ $pag.PageNumber }} of {{ $pag.TotalPages }} <span class="page-marker-span">· {{ partial "date-span.html" $pag.Pages }}</span>
+      {{- end -}}
+    </h1>
+    {{ with site.GetPage "/archive" }}<a href="{{ .RelPermalink }}">Browse by year</a>{{ end }}
+  </div>
+
+  <section class="card-grid" aria-label="Posts">
     {{ range $pag.Pages }}
       {{ partial "card.html" . }}
     {{ end }}

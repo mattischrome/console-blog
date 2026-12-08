@@ -1,17 +1,31 @@
 {{- /*
   post-meta.html — date, reading time and tags for a post.
-  Used both inside cards and in the header of single posts, so the same
-  information appears in both places (as the brief requires).
+  Used both inside cards and in the header of single posts.
+
+  Context: a Page (full tag list, as on single posts), or a dict
+    (dict "page" <Page> "tagLimit" 3)
+  which drops the spelled-out year tags (the date already says it) and
+  shows at most tagLimit tags plus a "+N" count, as on cards.
 */ -}}
+{{- $p := . -}}
+{{- $limit := 0 -}}
+{{- if reflect.IsMap . }}{{ $p = .page }}{{ $limit = .tagLimit | default 0 }}{{ end -}}
+{{- $tags := $p.Params.tags -}}
+{{- $more := 0 -}}
+{{- if $limit -}}
+  {{- $tags = partial "tags-without-years.html" $p -}}
+  {{- if gt (len $tags) $limit }}{{ $more = sub (len $tags) $limit }}{{ $tags = first $limit $tags }}{{ end -}}
+{{- end -}}
 <div class="post-meta">
-  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>
-  {{ if gt .WordCount 0 }}<span class="meta-sep" aria-hidden="true">·</span>
-  <span>{{ .ReadingTime }} min read</span>{{ end }}
-  {{ with .Params.tags }}
+  <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2 Jan 2006" }}</time>
+  {{ if gt $p.WordCount 0 }}<span class="meta-sep" aria-hidden="true">·</span>
+  <span>{{ $p.ReadingTime }} min read</span>{{ end }}
+  {{ with $tags }}
   <ul class="tag-list">
     {{ range . }}
     <li><a href="{{ (site.GetPage (printf "/tags/%s" (. | urlize))).RelPermalink | default (printf "/tags/%s/" (. | urlize) | relURL) }}">#{{ . }}</a></li>
     {{ end }}
+    {{ with $more }}<li class="tag-more">+{{ . }}<span class="visually-hidden"> more {{ if eq . 1 }}tag{{ else }}tags{{ end }}</span></li>{{ end }}
   </ul>
   {{ end }}
 </div>

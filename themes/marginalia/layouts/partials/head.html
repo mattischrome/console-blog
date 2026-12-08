@@ -5,7 +5,15 @@
 */ -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+{{- /* Paginated listings name their page ("Page 2 · mattischrome"), so tabs,
+       history and screen readers can tell /page/2/ from page 1. The
+       .Paginate calls must match the ones in index.html and term.html:
+       Hugo builds one paginator per page and reuses it. */ -}}
+{{- $pageNum := 1 -}}
+{{- if .IsHome }}{{ $pageNum = (.Paginate (where site.RegularPages "Section" "posts")).PageNumber }}
+{{- else if eq .Kind "term" }}{{ $pageNum = (.Paginate .Pages).PageNumber }}{{ end -}}
+{{- $pageLabel := cond (gt $pageNum 1) (printf "Page %d · " $pageNum) "" -}}
+<title>{{ if .IsHome }}{{ $pageLabel }}{{ site.Title }}{{ else }}{{ .Title }} · {{ $pageLabel }}{{ site.Title }}{{ end }}</title>
 {{- /* Meta description: see partials/page-description.html for the rules. */ -}}
 {{ with partial "page-description.html" . }}<meta name="description" content="{{ . }}">{{ end }}
 {{ with .Permalink }}<link rel="canonical" href="{{ . }}">{{ end }}

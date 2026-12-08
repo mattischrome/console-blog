@@ -65,12 +65,10 @@
       const img = m.image || DEFAULT_HERO;
       return `
         <article class="card ${cls}">
-          <a class="card-link" href="${esc(r.url)}">
-            <figure class="card-hero"><img src="${esc(img)}" alt="" loading="lazy"></figure>
-            ${m.category ? `<span class="chip">${esc(m.category)}</span>` : ""}
-            <h2 class="card-title">${esc(m.title || r.url)}</h2>
-            <p class="card-summary">${r.excerpt}</p>
-          </a>
+          <figure class="card-hero"><img src="${esc(img)}" alt="" loading="lazy"></figure>
+          ${m.category ? `<span class="chip">${esc(m.category)}</span>` : ""}
+          <h2 class="card-title"><a class="card-link" href="${esc(r.url)}">${esc(m.title || r.url)}</a></h2>
+          <p class="card-summary">${r.excerpt}</p>
           ${m.date ? `<footer class="card-meta"><div class="post-meta"><time>${esc(m.date)}</time></div></footer>` : ""}
         </article>`;
     }
