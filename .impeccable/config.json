@@ -1,1 +1,10 @@
-{ "buildPath": "comp" }
+{
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [
+      "public/**"
+    ],
+    "ignoreValues": []
+  }
+}
