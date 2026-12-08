@@ -10,7 +10,7 @@ hero_alt: "Illustration for the post “Andrew O'Hagan, Caledonian Road”"
 hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 29 November 2026."
 ---
 
-"Caledonian Road"{{< marginfigure src="images/aoh-caledonian-road-cover.jpg" alt="Cover of Caledonian Road by Andrew O'Hagan" caption="Faber & Faber paperback cover." >}} is a novel by Andrew O'Hagan, set in London just after the Covid-19 pandemic. While the narrative centres mostly on Campbell Flynn, a disillusioned academic, the novel is a state of the nation address with a large cast of characters all peripherally connected to him. This retinue includes Russian oligarchs and their wayward sons, Polish drug dealers, grime rappers, elite London fashion houses, art world grifters, old money, new money, and a student named Milo with a point to prove. If you feel like the world is spiralling into complexity and chaos, this might be the novel for you. Or maybe not.
+"Caledonian Road" is a novel by Andrew O'Hagan, set in London just after the Covid-19 pandemic.{{< marginfigure src="images/aoh-caledonian-road-cover.jpg" alt="Cover of Caledonian Road by Andrew O'Hagan" caption="Faber & Faber paperback cover." >}} While the narrative centres mostly on Campbell Flynn, a disillusioned academic, the novel is a state of the nation address with a large cast of characters all peripherally connected to him. This retinue includes Russian oligarchs and their wayward sons, Polish drug dealers, grime rappers, elite London fashion houses, art world grifters, old money, new money, and a student named Milo with a point to prove. If you feel like the world is spiralling into complexity and chaos, this might be the novel for you. Or maybe not.
 
 <!--more-->
 ## Miasma of Glitz
