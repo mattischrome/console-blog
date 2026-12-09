@@ -38,4 +38,4 @@ shelves:
   #   size: 400x400
 ---
 
-Mostly getting this blog up and running again at the moment. And dealing with the aftermath of a leak in the kitchen at home.
+Tinkering with this blog up and getting more posts written. Getting ready for Christmas without a kitchen table. Looking forward to 2027!
