@@ -925,6 +925,10 @@ input.margin-toggle {
     margin: 0.35rem 0 0.75rem 1.25rem;
   }
   .margin-figure img { width: 100%; }
+  /* Full-width media starts below any margin figure still floating beside
+     the text. A carousel's scrolling track would otherwise shrink to fit
+     beside the float. */
+  .post-content > figure { clear: right; }
 
   /* Text-note toggles. The mono "⊕ note" label (⊖ when open) and the
      sidenote number get a padded hit area of about 44px tall, with

@@ -84,3 +84,9 @@ theme = 'marginalia'
         [markup.goldmark.extensions.passthrough.delimiters]
           block = [['$$', '$$']]
           inline = [['\(', '\)']]
+
+# Keep (collapsed) whitespace when minifying HTML. Without it the minifier
+# treats the theme's inline <x-margin> wrapper as a block element and drops
+# the space after sidenotes and margin figures ("photogenic)but").
+[minify.tdewolff.html]
+  keepWhitespace = true
