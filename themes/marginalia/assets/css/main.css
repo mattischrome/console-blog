@@ -1007,6 +1007,11 @@ input.margin-toggle {
     grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
     align-items: start;
   }
+  /* The rail copy of the TOC is hidden here (the inline copy shows), so its
+     wrapper must not hold an empty grid cell ahead of the boxes. */
+  .toc-rail-wrap { display: none; }
+  /* the pager spans the same width, so its plates line up with the boxes */
+  .post-wrap .post-pager { max-width: calc(var(--content-w) + var(--margin-gap) + var(--margin-w)); }
 }
 
 /* On wide screens the sidebars become a right-hand rail.
