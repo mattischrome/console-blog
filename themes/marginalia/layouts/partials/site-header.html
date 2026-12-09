@@ -5,10 +5,22 @@
   no default menu). To add a page to the menu, either:
     a) add `menus: main` to that page's front matter, or
     b) add a [[menus.main]] entry in the site's hugo.toml (see README).
+
+  Narrow screens (below 48rem): the menu folds behind a button left of the theme
+  toggle. The button starts hidden and the script reveals it and adds
+  .has-menu-button to the header, which is what hides the menu in CSS, so
+  without JavaScript the menu simply shows in full.
 */ -}}
 <header class="site-header">
   <a class="site-title" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
-  <nav class="site-nav" aria-label="Main menu">
+  <button class="menu-button" type="button" id="menu-button" aria-expanded="false" aria-controls="site-nav" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false">
+      <path class="menu-bars" d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      <path class="menu-cross" d="M5.5 5.5l13 13M18.5 5.5l-13 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>
+    <span class="visually-hidden">Menu</span>
+  </button>
+  <nav class="site-nav" id="site-nav" aria-label="Main menu">
     <ul>
       {{ range site.Menus.main }}
       <li>
@@ -19,3 +31,21 @@
   </nav>
   {{ partial "theme-toggle.html" . }}
 </header>
+<script>
+  (() => {
+    const header = document.querySelector(".site-header");
+    const btn = document.getElementById("menu-button");
+    if (!header || !btn) return;
+    const set = (open) => {
+      btn.setAttribute("aria-expanded", open);
+      header.classList.toggle("menu-open", open);
+    };
+    btn.addEventListener("click", () => set(btn.getAttribute("aria-expanded") !== "true"));
+    // Escape closes the open menu and puts focus back on the button
+    header.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && header.classList.contains("menu-open")) { set(false); btn.focus(); }
+    });
+    btn.hidden = false;
+    header.classList.add("has-menu-button");
+  })();
+</script>

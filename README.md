@@ -175,6 +175,8 @@ A category missing from the first two places falls back to the default teal. One
 
 The site follows the visitor's system setting (light or dark). The sun/moon button at the right of the menu overrides it, and the choice is remembered in the browser. Switching back to whatever the system shows goes back to following the system.
 
+Below 48rem (phones and small tablets) the menu folds behind a ☰ button to the left of the sun/moon button. Without JavaScript the whole menu shows instead.
+
 The dark palette and each category's dark text shade are in section 2b of `main.css`, written as `light-dark(light value, dark value)`. The table above shows the light-mode values. Browsers too old for `light-dark()` (Safari before 17.5) get the light theme and no button.
 
 If you update this table, regenerate the swatches too: they are 48×20 SVGs in `docs/swatches/`, named after the first category in each group.

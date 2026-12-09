@@ -290,14 +290,59 @@ hr { border: 0; border-top: 2px dashed var(--line); margin: 2.5rem 0; }
 .theme-toggle .theme-icon-sun,
 .theme-toggle[data-showing="dark"] .theme-icon-moon { display: none; }
 .theme-toggle[data-showing="dark"] .theme-icon-sun { display: block; }
-/* Narrow screens: the menu wraps under the title, so lift the toggle up to
-   the title's row rather than leaving it alone on a third line. */
-@media (max-width: 40rem) {
+/* Menu button (site-header.html): phones only, left of the theme toggle.
+   Three bars when closed, a cross when open. */
+.menu-button {
+  display: none;
+  align-self: center;
+  padding: 0.45rem;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+.menu-button:hover { color: var(--cat-deep); }
+.menu-button:focus-visible { outline: 2px solid var(--cat); outline-offset: 2px; }
+.menu-button svg { display: block; }
+.menu-button .menu-cross,
+.menu-button[aria-expanded="true"] .menu-bars { display: none; }
+.menu-button[aria-expanded="true"] .menu-cross { display: inline; }
+
+/* Narrow screens (below 48rem, where title, six menu items and the toggle
+   no longer fit one row): the menu sits under the title row, with the
+   buttons lifted up to the title's row. */
+@media (max-width: 48rem) {
+  .menu-button:not([hidden]) { display: inline-flex; margin-left: auto; order: 1; }
   .theme-toggle { order: 1; }
+  .has-menu-button .theme-toggle { margin-left: 0; }
+  .site-header.has-menu-button { column-gap: 0.25rem; }
   .site-nav { order: 2; flex-basis: 100%; }
-  /* Six items don't fit one row on a phone. A three-column grid makes two
-     tidy rows instead of one full row and a lone straggler. */
+  /* No JavaScript: the whole menu shows. Six items don't fit one row, so a
+     three-column grid makes two tidy rows rather than one and a straggler. */
   .site-nav ul { display: grid; grid-template-columns: repeat(3, max-content); gap: 0.4rem 1.5rem; }
+  /* With the button: folded away until opened, then one item per row with
+     a full-width tap target. */
+  .has-menu-button:not(.menu-open) .site-nav { display: none; }
+  .has-menu-button .site-nav ul {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 0.75rem;
+    border-top: 1.5px dashed var(--line);
+  }
+  .has-menu-button .site-nav li { border-bottom: 1.5px dashed var(--line); }
+  .has-menu-button .site-nav a {
+    display: block;
+    padding: 0.7rem 0;
+    font-size: 1.15rem;
+    border-bottom: 0;
+  }
+  .has-menu-button .site-nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: var(--cat);
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.3em;
+  }
 }
 
 .site-footer {
