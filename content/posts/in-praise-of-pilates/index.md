@@ -1,5 +1,5 @@
 ---
-categories: Life Experience
+categories: Life Experiences
 date: '2025-01-13'
 tags: ["Life Experience", "Pilates", "Twenty Five", "Consistency", "Fitness"]
 title: In Praise of Pilates

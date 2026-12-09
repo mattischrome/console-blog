@@ -1,5 +1,5 @@
 ---
-categories: Life Experience
+categories: Life Experiences
 date: '2023-04-09'
 tags: ["Rules", "Thoughts", "Life Experiences", "Twenty Three"]
 title: A list for '23
