@@ -1,5 +1,5 @@
 ---
-categories: Latex
+categories: Programming
 date: '2022-02-08'
 tags: ["LaTeX", "Captions", "Footnotes", "Twenty Two"]
 title: 'TIL: footnotes in Latex captions'

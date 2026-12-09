@@ -1,5 +1,5 @@
 ---
-categories: Creativity
+categories: Ideas
 date: '2025-02-06'
 tags: ["Twenty Five", "Creativity", "Pottery"]
 title: Ingrid's Pottery
@@ -12,4 +12,5 @@ Here are some photos of Ingrid's pottery, some very pretty pots! (And more compl
 <!--more-->
 
 ![A photo of some pots by Ingrid on a table, side on](./images/Ingrids_pottery_02.jpg)
+
 ![A photo of some pots by Ingrid on a table, from above](./images/Ingrids_pottery_03.jpg)

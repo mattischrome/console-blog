@@ -1,5 +1,5 @@
 ---
-categories: Random
+categories: Ideas
 date: "2024-01-14"
 slug: sofa-so-good
 tags: ["Twenty Four", "Sofa", "Projects", "Puns"]

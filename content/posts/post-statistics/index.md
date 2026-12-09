@@ -1,5 +1,5 @@
 ---
-categories: Maths
+categories: Blogging
 date: '2025-02-15'
 tags: ["Twenty Five", "Meta", "Blogging", "Stats"]
 title: Post Statistics

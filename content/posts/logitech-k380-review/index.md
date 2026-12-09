@@ -1,5 +1,5 @@
 ---
-categories: Gadgets
+categories: Technology
 date: '2016-06-09'
 tags: ["Gadgets", "Sixteen", "Keyboard", "Writing"]
 title: Logitech K380 Review

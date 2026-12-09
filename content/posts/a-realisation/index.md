@@ -1,5 +1,5 @@
 ---
-categories: Coding
+categories: Programming
 date: '2025-01-16'
 tags: ["Coding", "Software", "Twenty Five", "Ideas"]
 title: A Realisation

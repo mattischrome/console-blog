@@ -1,5 +1,5 @@
 ---
-categories: Albums
+category: Music
 date: '2025-04-08'
 tags: ["Album", "Music", "Electronica", "Dance", "Understated Classics", "Album Revisit"]
 title: 808 State, Don Solaris

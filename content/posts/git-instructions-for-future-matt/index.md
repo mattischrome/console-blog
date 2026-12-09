@@ -1,5 +1,5 @@
 ---
-categories: Coding
+categories: Software
 date: "2024-01-07"
 slug: git-instructions-for-future-matt
 tags: ["Coding","Twenty Four","Blogging","Hugo","git"]

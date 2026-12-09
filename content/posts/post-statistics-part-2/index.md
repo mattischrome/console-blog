@@ -1,5 +1,5 @@
 ---
-categories: R
+categories: Blogging
 date: '2025-02-16'
 tags: ["Twenty Five", "Stats", "R", "Blogging", "Charts"]
 title: Post Statistics, Part 2

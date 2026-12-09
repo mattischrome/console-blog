@@ -1,5 +1,5 @@
 ---
-categories: Meta
+categories: Blogging
 date: '2025-01-11'
 tags: ["Twenty Five", "Blogging", "Consistency", "Writing", "Meta", "Portsmouth F.C."]
 title: Don't Break The Chain

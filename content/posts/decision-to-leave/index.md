@@ -1,5 +1,5 @@
 ---
-categories: Movies
+categories: Films
 date: '2023-05-31'
 tags: ["Movies", "South Korea", "Detective Story", "Twenty Three"]
 title: Decision to Leave

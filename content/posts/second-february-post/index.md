@@ -1,5 +1,5 @@
 ---
-categories: Blog
+categories: Blogging
 date: '2022-02-02'
 tags: ["Ruby", "M1", "Jekyll", "Software", "Blogging", "Twenty Two"]
 title: A February Project
