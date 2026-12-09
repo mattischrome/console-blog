@@ -22,7 +22,7 @@
     {{- /* Search metadata for pagefind: the colour class and date travel with
            each result so search.html can draw it as a proper card. */ -}}
     <span hidden data-pagefind-meta="cat_class:{{ partial "category-class.html" $p }}"></span>
-    <span hidden data-pagefind-meta="date:{{ $p.Date.Format "2 Jan 2006" }}"></span>
+    {{ if not $p.Date.IsZero }}<span hidden data-pagefind-meta="date:{{ $p.Date.Format "2 Jan 2006" }}"></span>{{ end }}
     <header class="post-header">
       {{ with partial "first-category.html" $p }}
       <a class="chip" data-pagefind-meta="category" data-pagefind-ignore href="{{ printf "/categories/%s/" (. | urlize) | relURL }}">{{ . }}</a>

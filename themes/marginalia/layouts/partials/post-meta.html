@@ -28,8 +28,10 @@
 {{- end -}}
 <div class="post-meta">
   {{ if $showDate }}
-  <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2 Jan 2006" }}</time>
-  {{ if gt $p.WordCount 0 }}<span class="meta-sep" aria-hidden="true">·</span>
+  {{- /* Pages without a date (e.g. About) show no date, not 1 Jan 0001 */ -}}
+  {{ $hasDate := not $p.Date.IsZero }}
+  {{ if $hasDate }}<time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "2 Jan 2006" }}</time>{{ end }}
+  {{ if gt $p.WordCount 0 }}{{ if $hasDate }}<span class="meta-sep" aria-hidden="true">·</span>{{ end }}
   <span>{{ $p.ReadingTime }} min read</span>{{ end }}
   {{ end }}
   {{ with $tags }}

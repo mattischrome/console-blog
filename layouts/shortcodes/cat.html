@@ -1,0 +1,20 @@
+{{- /*
+  cat — a category name highlighted in that category's colour, linking to
+  the category page.
+
+    {{< cat "Music" >}}                → "Music", magenta
+    {{< cat "Films" "short films" >}}  → "short films", sepia, links to /categories/films/
+
+  Colours come from the .cat-<name> rules in main.css; a category without
+  one inherits the page's colour.
+*/ -}}
+{{- $cat := .Get 0 -}}
+{{- $text := .Get 1 | default $cat -}}
+{{- $slug := $cat | lower | urlize -}}
+{{- $page := site.GetPage (printf "/categories/%s" $slug) -}}
+{{- if $page -}}
+<a class="cat-mark cat-{{ $slug }}" href="{{ $page.RelPermalink }}">{{ $text }}</a>
+{{- else -}}
+{{- warnf "cat shortcode: no category %q (in %s)" $cat .Page.File.Path -}}
+<span class="cat-mark cat-{{ $slug }}">{{ $text }}</span>
+{{- end -}}
