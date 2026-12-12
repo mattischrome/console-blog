@@ -4,7 +4,9 @@
   returns to the first (and back from the first goes to the last).
 
   Usage (paths are relative to the post bundle), one image per line,
-  optionally followed by | and its alt text:
+  optionally followed by | and its alt text. Alt text given this way is
+  also shown in the caption while that image is on screen, ahead of the
+  shared caption:
     {{< carousel caption="Three days in Rome; markdown allowed." >}}
     images/forum.jpg | The Forum in the morning
     images/pantheon.jpg | Inside the Pantheon
@@ -89,7 +91,7 @@
   <div class="carousel-frame"{{ with $ratio }} style="--carousel-ratio: {{ . | safeCSS }}"{{ end }}>
     <ul class="carousel-track" tabindex="0">
       {{- range $i, $it := $items }}
-      <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ add $i 1 }} of {{ $n }}">
+      <li class="carousel-slide" role="group" aria-roledescription="slide" aria-label="{{ add $i 1 }} of {{ $n }}"{{ with $it.alt }} data-caption="{{ . }}"{{ end }}>
         {{ partial "responsive-img.html" (dict "img" $it.img "widths" (slice 700 1400) "sizes" "(max-width: 39rem) calc(100vw - 3rem), 36rem" "alt" $it.alt) }}
       </li>
       {{- end }}
@@ -101,6 +103,14 @@
   </div>
   <figcaption>
     {{- if gt $n 1 }}<span class="carousel-count" aria-live="polite">1 / {{ $n }}</span>{{ end -}}
+    {{- /* per-image caption from the alt text; the script swaps it as the
+           slides change. aria-hidden because the img alt already says it */ -}}
+    {{- $hasAlt := false -}}
+    {{- range $items }}{{ if .alt }}{{ $hasAlt = true }}{{ end }}{{ end -}}
+    {{- if $hasAlt }}
+    {{- $firstAlt := (index $items 0).alt }}
+    <span class="carousel-slide-caption" aria-hidden="true"{{ if not $firstAlt }} hidden{{ end }}><span class="carousel-slide-text">{{ $firstAlt }}</span>{{ if $caption }}<span class="carousel-slide-sep"> — </span>{{ end }}</span>
+    {{- end -}}
     {{- with $caption }} {{ . | markdownify }}{{ end -}}
   </figcaption>
 </figure>

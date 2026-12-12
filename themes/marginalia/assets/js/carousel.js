@@ -11,6 +11,8 @@
       var n = slides.length;
       if (n < 2) return;
       var count = c.querySelector('.carousel-count');
+      var slideCap = c.querySelector('.carousel-slide-caption');
+      var slideText = slideCap && slideCap.querySelector('.carousel-slide-text');
       var prev = c.querySelector('.carousel-prev');
       var next = c.querySelector('.carousel-next');
 
@@ -24,7 +26,13 @@
       var queued = false;
       function update() {
         queued = false;
-        if (count) count.textContent = (current() + 1) + ' / ' + n;
+        var i = current();
+        if (count) count.textContent = (i + 1) + ' / ' + n;
+        if (slideText) {
+          var cap = slides[i].getAttribute('data-caption') || '';
+          slideText.textContent = cap;
+          slideCap.hidden = !cap;
+        }
       }
 
       prev.addEventListener('click', function () { go(current() - 1); });

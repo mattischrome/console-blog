@@ -755,6 +755,7 @@ figcaption {
 .carousel-next { right: 0.6rem; }
 .carousel-count { font-variant-numeric: tabular-nums; margin-right: 0.5em; }
 .carousel-count:not(:last-child)::after { content: " ·"; }
+.carousel-slide-caption[hidden] { display: none; }
 .carousel-missing {               /* only rendered by `hugo serve` */
   font-family: var(--font-meta);
   font-size: 0.85rem;
