@@ -16,7 +16,7 @@ hero_alt: "Illustration for the post “The New New Look Mattischrome”"
 hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 13 December 2026."
 ---
 
-It's been a while since I refreshed the look and feel of the blog. While this new design has been up now for at least a month, using it in actuality to write more posts and add further features has been an iterative process. This post runs through a few of the different novelties and features of the re-design.
+It's been a while since I refreshed the look and feel of the blog. While this new design has been up now for at least a month, using it to write more posts and add further features has been an iterative process. This post runs through a few of the different novelties and features of the re-design.
 
 Like everything nowadays the theme started as a prompt to AI. In fact, there were several dry runs to help me understand what I needed to be really specific about. I'm used to this as the old way of doing things was to trawl through catalogues of themes and satisfice my way to a site design that was close to what I wanted. Over the years I've found that there are some features that never get covered by themes and I've learned how to code these myself. I've developed a strong sense of what I want and this was helpful when prompting Claude for several Hugo themes that were pretty ordinary.
 
@@ -79,7 +79,7 @@ Hugo shortcode syntax has never sat that comfortably with me. Jekyll's shortcode
 * **marginfigure** - images that go into the margin if the screen is wide enough and are smooshed into about two thirds of the page if it isn't. Essentially these are for images that are parenthetical or catty asides
 * **rawhtml** - mostly for embedding Spotify and Apple Music playlists when I was starting out with Hugo because by default it doesn't allow you to put raw HTML into markdown pages. I've changed some of the settings since so this is mostly a legacy shortcode.
 
-There are a few shortcodes that haven't been used a lot yet and I have plans for a few more. They're really useful for streamlining things you want to include in a post and getting down to the actual writing a bit quicker. I've used figures and carousels a lot while writing the three posts about our big trip to Italy ([1](/posts/big-italy-trip/), [2](/posts/big-italy-trip-part-two/), and [3](/posts/big-italy-trip-part-three/)) so I think having those sorted out is helping to write more posts.
+There are a few shortcodes that haven't been used a lot yet and I have plans for a few more. They're really useful for streamlining things you want to include in a post and getting down to the actual writing a bit quicker. I've used figures and carousels a lot while writing the three posts about our big trip to Italy ([1](/posts/big-italy-trip/), [2](/posts/big-italy-trip-part-two/), and [3](/posts/big-italy-trip-part-three/)) so I think having those sorted out is helping me to write more posts.
 
 ## Scripts
 
