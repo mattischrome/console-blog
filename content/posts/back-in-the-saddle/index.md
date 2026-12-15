@@ -7,9 +7,9 @@ tags:
   - "Posting"
   - "Routine"
 categories: Writing
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Back in the Saddle”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-4.jpg
+hero_alt: "Overlapping landscape postcards show mountains, sunsets, villages, and cypress trees, with a black cat sitting among them."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 
 I did that thing I sometimes do and that is _really think about what I'd like my blog to look like_ instead of actually getting on and writing some posts. 

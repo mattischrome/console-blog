@@ -5,9 +5,9 @@ date: '2026-11-29T17:36:18+00:00'
 tags: ["Twenty Six", "Books", "Andrew O'Hagan", "Fiction", "London", "News"]
 tableOfContents: true
 draft: false
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Andrew O'Hagan, Caledonian Road”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 29 November 2026."
+hero: images/hero-2.jpg
+hero_alt: "An open book depicts a bustling London street beside the Thames, with Big Ben, the London Eye, a red bus, pedestrians, and a black cat."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 14 December 2026."
 ---
 
 "Caledonian Road" is a novel by Andrew O'Hagan, set in London just after the Covid-19 pandemic.{{< marginfigure src="images/aoh-caledonian-road-cover.jpg" alt="Cover of Caledonian Road by Andrew O'Hagan" caption="Faber & Faber paperback cover." >}} While the narrative centres mostly on Campbell Flynn, a disillusioned academic, the novel is a state of the nation address with a large cast of characters all peripherally connected to him. This retinue includes Russian oligarchs and their wayward sons, Polish drug dealers, grime rappers, elite London fashion houses, art world grifters, old money, new money, and a student named Milo with a point to prove. If you feel like the world is spiralling into complexity and chaos, this might be the novel for you. Or maybe not.

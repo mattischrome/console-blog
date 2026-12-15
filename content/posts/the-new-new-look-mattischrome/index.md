@@ -11,9 +11,9 @@ tags:
   - "Writing"
 draft: false
 toc: true
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “The New New Look Mattischrome”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 13 December 2026."
+hero: images/hero-2.jpg
+hero_alt: "A black cat with yellow eyes sits on colorful paper sheets, touching a half-black, half-white circular disk."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 14 December 2026."
 ---
 
 It's been a while since I refreshed the look and feel of the blog. While this new design has been up now for at least a month, using it to write more posts and add further features has been an iterative process. This post runs through a few of the different novelties and features of the re-design.
