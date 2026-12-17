@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2020-12-31'
 tableOfContents: true
 tags: ["Album Digest", "Music", "Twenty"]

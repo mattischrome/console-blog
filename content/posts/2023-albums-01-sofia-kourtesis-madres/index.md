@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-31'
 slug: 2023-albums-01-sofia-kourtesis-madres
 tags: ['Album Digest','Music','Twenty Three','Albums','Sofia Kourtesis','Electronic']

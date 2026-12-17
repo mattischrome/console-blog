@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-23'
 tags: ["Twenty Five","Album","Dance","Electronic","Underworld"]
 title: Underworld, Strawberrry Hotel

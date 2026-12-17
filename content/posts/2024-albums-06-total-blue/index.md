@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-05'
 tableOfContents: true
 tags: ["Twenty Four", "Music", "Total Blue", "Electronic", "Jazz", "Ambient"]

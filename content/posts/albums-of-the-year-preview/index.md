@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-21'
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Blogging", "Meta"]
 title: 2023 Albums of the Year Preview

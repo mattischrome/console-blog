@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-01'
 tableOfContents: true
 tags: ["Twenty Four", "Albums", "Indie", "Postmodern", "Yard Act"]

@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-24'
 slug: 2023-albums-08-ebtg-fuse
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "EBTG", "Electronic"]

@@ -134,7 +134,7 @@ Category names are matched case-insensitively, with spaces turned into hyphens, 
 | ![](docs/swatches/ideas.svg) | Ideas | `#00a3c4` | `#006a80` | cyan |
 | ![](docs/swatches/life-experiences.svg) | Life Experiences, Life Experience | `#ff7a59` | `#a8381d` | coral |
 | ![](docs/swatches/travel.svg) | Travel | `#1e88e5` | `#135d9e` | clear azure |
-| ![](docs/swatches/album-digest.svg) | Album Digest, Albums | `#d7263d` | `#9b1528` | crimson |
+| ![](docs/swatches/album-digest.svg) | Album Digest, Albums (reserved: no posts use it) | `#d7263d` | `#9b1528` | crimson |
 | ![](docs/swatches/writing.svg) | Writing, Short Fiction, Poems | `#6f42c1` | `#53309e` | violet |
 | ![](docs/swatches/films.svg) | Films, Movies | `#8d5524` | `#6b3f17` | sepia |
 | ![](docs/swatches/art.svg) | Art, Theatre, Creativity | `#b04bd6` | `#7b2a99` | orchid |

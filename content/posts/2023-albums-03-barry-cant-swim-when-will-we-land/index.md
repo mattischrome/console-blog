@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-29'
 slug: 2023-albums-03-barry-cant-swim-when-will-we-land
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Barry Can't Swim", "Electronic"]

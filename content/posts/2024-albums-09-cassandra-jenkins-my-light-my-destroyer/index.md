@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-02'
 tableOfContents: true
 tags: ["Twenty Four", "Cassandra Jenkins", "Female vocalist", "Indie", "Rock"]

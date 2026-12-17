@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-30'
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "James Holden", "Electronic"]
 title: '2023 Albums of the Year #2: James Holden, Imagine This is a High Dimensional Space of All Possibilities'

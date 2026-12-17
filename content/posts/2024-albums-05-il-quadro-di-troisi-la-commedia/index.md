@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-06'
 tableOfContents: true
 tags: ["Twenty Four", "Album", "Italy", "Il Quadro di Troisi", "Electronic"]

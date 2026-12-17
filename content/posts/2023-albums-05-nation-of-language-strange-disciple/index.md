@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-27'
 slug: 2023-albums-05-nation-of-language-strange-disciple
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Nation of Language", "Electronic", "Indie"]

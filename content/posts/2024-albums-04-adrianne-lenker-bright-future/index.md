@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-07'
 tableOfContents: true
 tags: ["Twenty Four","Album","Indie","Rock","Country","Big Thief","Adrianne Lenker"]

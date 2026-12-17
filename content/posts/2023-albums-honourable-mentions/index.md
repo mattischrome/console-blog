@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2024-01-01'
 slug: 2023-albums-honourable-mentions
 tableOfContents: true

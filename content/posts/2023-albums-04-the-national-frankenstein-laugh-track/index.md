@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-28'
 slug: 2023-albums-04-the-national-frankenstein-laugh-track
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "The National", "Rock", "Indie"]

@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-23'
 slug: 2023-albums-09-fever-ray-radical-romantics
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Fever Ray", "Electronic"]

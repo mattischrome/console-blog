@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-09'
 tableOfContents: true
 tags: ["Twenty Four", "Country", "Indie", "Rock", "Album", "Waxahatchee"]

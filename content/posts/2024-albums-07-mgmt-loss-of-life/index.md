@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-04'
 tableOfContents: true
 tags: ["Twenty Four", "MGMT", "Rock", "Indie"]

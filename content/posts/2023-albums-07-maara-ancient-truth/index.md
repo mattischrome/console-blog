@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-25'
 slug: 2023-albums-07-maara-ancient-truth
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Maara", "Electronic"]

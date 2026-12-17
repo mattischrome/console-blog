@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2023-12-26'
 slug: 2023-albums-06-grails-anches-en-maat
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Grails", "Rock"]

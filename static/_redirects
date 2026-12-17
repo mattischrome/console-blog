@@ -356,3 +356,8 @@
 /assets/images/wedding/wedding_6.jpg  /posts/the-same-yet-different/images/wedding_6.jpg  301
 /assets/images/civ/gorgo_1.jpg  /posts/the-lost-guide-to-civ-vi/images/gorgo_1.jpg  301
 /assets/images/other/StickerGraph.jpg  /posts/euro-2016-panini-stickers/images/StickerGraph.jpg  301
+
+# The Album Digest category was retired in December 2026; its posts are now
+# in Music. Netlify only applies this while no page exists at the old
+# address, so reusing the category later takes over again automatically.
+/categories/album-digest/*  /categories/music/:splat  301

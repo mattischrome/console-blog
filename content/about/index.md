@@ -12,7 +12,7 @@ I live in Chichester, in West Sussex. Nobody pays me to write this, and there's 
 
 ### What you'll find here
 
-- **{{< cat "Music" >}}.** Reviews, ten albums of the year every Christmas, and {{< cat "Understated Classics" >}}, my slightly too personal reviews of albums I love. Further back, there's a long run of monthly {{< cat "Album Digest" "Album Digests" >}}.
+- **{{< cat "Music" >}}.** Reviews, ten albums of the year every Christmas, and {{< cat "Understated Classics" >}}, my slightly too personal reviews of albums I love. Further back, there's a long run of monthly album digests too.
 - **{{< cat "Books" >}}.** Mostly fiction, with a weakness for J. G. Ballard and Iain M. Banks.
 - **{{< cat "Travel" >}}.** Six months around <a class="cat-travel" href="{{< relref "/posts/south-america-trip-part-1" >}}">South America</a>, far too many waterfalls in Iceland, family visits to Australia, and a big trip around Italy.
 - **{{< cat "Theatre" >}}, {{< cat "Films" "films" >}} and {{< cat "Art" "art" >}}.** Shows from the Chichester Festival Theatre season, very short film reviews, and exhibitions.

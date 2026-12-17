@@ -1,5 +1,5 @@
 ---
-categories: Album Digest
+categories: Music
 date: '2025-01-03'
 tableOfContents: true
 tags: ["Twenty Four", "Pet Shop Boys", "Pop", "Dance"]

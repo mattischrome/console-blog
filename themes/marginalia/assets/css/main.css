@@ -78,7 +78,7 @@
 .cat-travel
   { --cat: #1e88e5; --cat-deep: #135d9e; }  /* clear azure  */
 .cat-album-digest, .cat-albums
-  { --cat: #d7263d; --cat-deep: #9b1528; }  /* crimson      */
+  { --cat: #d7263d; --cat-deep: #9b1528; }  /* crimson (reserved: no posts use it, Dec 2026) */
 .cat-writing, .cat-short-fiction, .cat-poems
   { --cat: #6f42c1; --cat-deep: #53309e; }  /* violet       */
 .cat-films, .cat-movies
