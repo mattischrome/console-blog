@@ -4,9 +4,9 @@ date: '2011-03-31'
 tableOfContents: true
 tags: ["Music", "Album Digest", "March", "Eleven", "Ramadanman", "Nicolas Jaar", "Julianna Barwick", "Yeasayer", "Saint Etienne", "LCD Soundsystem", "Salva"]
 title: Album Digest, March 2011
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, March 2011”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Abstract geometric composition of colorful semicircles, dots, bars, and blocks arranged in vertical bands on a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

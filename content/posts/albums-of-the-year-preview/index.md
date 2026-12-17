@@ -3,9 +3,9 @@ categories: Album Digest
 date: '2023-12-21'
 tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Blogging", "Meta"]
 title: 2023 Albums of the Year Preview
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “2023 Albums of the Year Preview”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A vinyl record stands in a rain-soaked city alley beneath a streetlamp, with a full moon and a cat on the wall."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Another year (nearly) over and so starting from tomorrow, I'm going to count down my top 10 albums of 2023. The rules are:
 

@@ -3,9 +3,9 @@ categories: Life Experiences
 date: '2015-01-01'
 tags: ["Happy New Year", "Fifteen", "Life Experiences", "Time Passing"]
 title: Happy New Year 2015!
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Happy New Year 2015!”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A circular arrangement of red, yellow, blue, and black segments surrounds a solid yellow center."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Just a brief message to wish everyone a happy new year. Getting my flat connected to the internet continues to be a trial so it's still not as easy to post as I would like. However, I have some workarounds now and I hope to write (and post) more often from now on.
 

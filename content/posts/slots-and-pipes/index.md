@@ -3,9 +3,9 @@ categories: Programming
 date: '2025-02-02'
 tags: ["R", "Twenty Five", "Programming", "Functional Programming", "Tidyverse"]
 title: Slots and Pipes
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Slots and Pipes”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A rising blue curve and four ascending colored bars appear on a large chart panel in a dramatic seaside setting."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Recent explorations in R have reminded me about two ways of thinking about how you refer to objects or (parts of objects) in the language.
 

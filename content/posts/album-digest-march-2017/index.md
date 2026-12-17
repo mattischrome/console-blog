@@ -4,9 +4,9 @@ date: '2017-03-31'
 tableOfContents: true
 tags: ["Album Digest", "March", "Music", "Blanck Mass", "The Shins", "Rolling Blackouts CF", "JFDR", "Seventeen"]
 title: Album Digest, March 2017
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, March 2017”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A hot pink wave crosses an abstract landscape of dark geometric shapes, teal circles, and gold accents on a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

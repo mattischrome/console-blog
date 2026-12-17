@@ -4,9 +4,9 @@ date: "2025-01-12"
 tableOfContents: true
 tags: ["Software", "Twenty Five", "Blogging", "Drafts", "Content Management", "Meta"]
 title: Fun With Chat-GPT
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Fun With Chat-GPT”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Nested brown paper folders of decreasing size sit open on a teal surface."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 I asked:
 

@@ -2,10 +2,10 @@
 date: '2021-11-24'
 tags: ["Music", "Spotify", "Apple", "Twenty One"]
 title: A pox on both their houses
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “A pox on both their houses”"
 categories: Music
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A black vinyl record with a pink center is squeezed between green and gray cushions."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 How hard is it to just listen to music these days?
 

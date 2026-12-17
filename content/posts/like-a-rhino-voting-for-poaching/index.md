@@ -3,9 +3,9 @@ categories: Politics and Beliefs
 date: '2015-05-09'
 tags: ["News", "Politics", "Fifteen"]
 title: Like a Rhino Voting for Poaching
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Like a Rhino Voting for Poaching”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A rhinoceros faces a seated hunter who points a rifle at its horn."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 There's a reason I cannot and will not vote Conservative, and like most people's apparent motive for voting tory it is also a selfish one. As someone employed in the public sector, working to ensure the greater good, I'm a member of an increasingly endangered species.
 

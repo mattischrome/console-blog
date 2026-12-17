@@ -4,9 +4,9 @@ date: '2011-05-31'
 tableOfContents: true
 tags: ["Music","Album Digest","May","Kate Bush","Africa Hitech","Fleet Foxes","TV On The Radio","Eleven"]
 title: Album Digest, May 2011
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, May 2011”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Intertwined red and navy ribbons weave around blocks and cream-colored balls, beside a bright pink zigzag rising across a rust-colored background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Four albums this month:
 

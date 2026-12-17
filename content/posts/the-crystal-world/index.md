@@ -4,9 +4,9 @@ date: '2010-09-26'
 tableOfContents: true
 tags: ["Books", "J. G. Ballard", "Reading Projects", "Science Fiction", "Ten"]
 title: J. G. Ballard, The Crystal World
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “J. G. Ballard, The Crystal World”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A large green leaf is partly transformed into jagged, glowing crystals against a dark background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 
 At last, Ballard in full flow. The Crystal World (TCW) is definitely the most enjoyable of the early trio of apocalyptic novels. It takes the successful elements of the first two and embellishes them with new details and ideas. At time of writing, TCW is definitely the best Ballard novel that I have read in its entirety.

@@ -4,9 +4,9 @@ date: '2013-04-30'
 tableOfContents: true
 tags: ["Album Digest", "April", "Music", "The Flaming Lips", "Wire", "James Blake", "The Knife", "Thirteen"]
 title: Album Digest, April 2013
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, April 2013”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A black wavy line with a magenta section crosses a teal circle, surrounded by scattered black fragments and a white circle."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Some great albums this month!
 

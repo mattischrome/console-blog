@@ -3,9 +3,9 @@ categories: Books
 date: '2016-05-17'
 tags: ["Paul McAuley", "Books", "Science Fiction", "Sixteen"]
 title: Paul McAuley, Something Coming Through
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Paul McAuley, Something Coming Through”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A spacecraft rests on a rail track as strange vines and red pods spill from its open hatch beneath a setting sun."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 "Something Coming Through" is a science fiction novel set in the near future. A few years after a brief nuclear war known as "The Spasm", an alien race known as the Jackaroo introduce themselves to humanity. The novel is funny, thoughtful, and politically charged. I found it to be a good read.
 

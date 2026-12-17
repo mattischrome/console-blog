@@ -5,9 +5,9 @@ slug: understated-classics-5
 tableOfContents: true
 tags: ["Understated Classics", "Bloc Party", "Music", "Rock", "Ten"]
 title: 'Understated Classics #5: A Weekend In The City by Bloc Party'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #5: A Weekend In The City by Bloc Party”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Cars travel along a rain-soaked city road at night, their headlights and taillights reflecting beneath glowing streetlamps and a distant skyline."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

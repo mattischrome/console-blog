@@ -4,9 +4,9 @@ date: '2014-09-25'
 tableOfContents: true
 tags: ["Maths", "Stats", "R", "Fourteen"]
 title: How to generate random numbers in R
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “How to generate random numbers in R”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A pyramid of blue dots with one pink dot, surrounded by colorful geometric shapes."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 This post deals with how to generate random numbers in R. It is good to know how to generate random numbers with a particular language or software package for at least one of the following three reasons:
 

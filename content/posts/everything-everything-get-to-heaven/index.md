@@ -3,9 +3,9 @@ categories: Music
 date: '2015-09-01'
 tags: ["Album Digest", "August", "Everything Everything", "Fifteen", "Music"]
 title: Everything Everything, Get To Heaven
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Everything Everything, Get To Heaven”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A huge open mouth lined with sharp pink teeth forms a circular frame around a blank center, surrounded by colorful paint splashes."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 It's difficult to write honestly about your feelings. It's difficult to write about your feelings consistently, for a living on a regular basis. It's difficult to write about your feelings when the world constantly intrudes with inanity, insanity and hatred. It's difficult to write under those conditions without seeming frayed, without coming loose at the edges.
 

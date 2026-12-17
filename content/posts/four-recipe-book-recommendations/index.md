@@ -4,9 +4,9 @@ date: '2019-04-22'
 tableOfContents: true
 tags: ["Books", "Recipe", "Food", "Nineteen"]
 title: Four Recipe Book Recommendations
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Four Recipe Book Recommendations”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A casserole dish filled with roasted Brussels sprouts, orange squash cubes, and strips of red onion."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 
 Here are some recipe book recommendations. A good set of recipes can provide you with many a project for a rainy day.

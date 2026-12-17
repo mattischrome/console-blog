@@ -3,9 +3,9 @@ categories: Understated Classics
 date: '2022-01-01'
 tags: ["Understated Classics", "Music", "Rock", "Electronic", "Dance", "Pop", "Twenty Two"]
 title: Understated Classics Or Not?
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics Or Not?”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A close-up of a black vinyl record with a pale blue center label."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 At the new year, thoughts and spare time for writing point me toward writing some new posts for my understated classics series. Expect some new ones soon.
 

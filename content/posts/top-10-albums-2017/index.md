@@ -4,9 +4,9 @@ date: '2017-12-31'
 tableOfContents: true
 tags: ["Music", "Lists", "Seventeen"]
 title: Top 10 Albums 2017
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Top 10 Albums 2017”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A colorful ribbon-like waveform sweeps across a cream background, forming loops and sharp peaks."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 <!--more-->
 

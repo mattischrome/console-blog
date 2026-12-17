@@ -5,9 +5,9 @@ slug: 2023-albums-honourable-mentions
 tableOfContents: true
 tags: ["Music", "Album Digest", "Twenty Three", "Twenty Four", "Albums"]
 title: '2023 Albums: Honourable Mentions'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “2023 Albums: Honourable Mentions”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A dark sun hangs amid swirling colorful clouds over a calm sea, with a small cat sitting on a rocky shore."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 A quick list of ten other albums I considered to be among the best of last year. I either listened to these less, or in the cases of "Transmission Three" and "Be Opened By The Wonderful" considered them to be ineligible as they are compilations.
 

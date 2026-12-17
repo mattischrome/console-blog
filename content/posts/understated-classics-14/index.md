@@ -4,9 +4,9 @@ date: '2011-11-07'
 slug: understated-classics-14
 tags: ["Understated Classics", "Bomb The Bass", "Music", "Electronic", "Eleven"]
 title: 'Understated Classics #14: Clear by Bomb The Bass'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #14: Clear by Bomb The Bass”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A small black cat sits beneath looping blue and black bands crossed by a jagged red waveform against a speckled beige and ochre background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 > I think it’s time to discuss your philosophy of drug use as it relates to artistic endeavour…
 

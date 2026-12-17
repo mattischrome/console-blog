@@ -5,9 +5,9 @@ slug: understated-classics-31
 tableOfContents: true
 tags: ["Understated Classics", "Music", "The KLF", "Fifteen", "Pop", "Electronic"]
 title: 'Understated Classics #31: The White Room by The KLF'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #31: The White Room by The KLF”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A black cat sits beside a white geometric room with arched openings and wavy black floor stripes, overlooking a sea and setting sun."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 This little masterpiece was released in 1991. I got my copy on cassette for Christmas that year, but by May in 1992 they'd already "retired" and split up.
 

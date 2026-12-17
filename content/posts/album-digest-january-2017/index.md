@@ -4,9 +4,9 @@ date: '2017-01-31'
 tableOfContents: true
 tags: ["Music","Album Digest","January","Mike Oldfield","Bonobo","The xx","Seventeen"]
 title: Album Digest, January 2017
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, January 2017”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A bagpipe with a green cover and brown leather bag sits amid curling magenta musical notes."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

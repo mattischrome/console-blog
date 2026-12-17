@@ -3,9 +3,9 @@ categories: Writing
 date: '2017-06-16'
 tags: ["Writing", "Ideas", "Seventeen"]
 title: Create
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Create”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Overlapping purple, orange, and black abstract shapes form a flowing composition on a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 It can be a struggle to keep writing. I've found this happened a lot since I moved the blog. First, there was  the business of moving things over. That meant a lot of thought about old posts and which ones I should keep. A lot of the time I thought "how on earth did I have time to write this?!"
 

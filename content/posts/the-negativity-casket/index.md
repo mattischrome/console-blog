@@ -4,9 +4,9 @@ date: "2024-01-12"
 slug: the-negativity-casket
 tags: ["Twenty Four", "Writing", "Emotions", "Diary", "Life Experiences"]
 title: The Negativity Casket
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “The Negativity Casket”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A dark, closed book crumbles into fragments as it floats above a rocky shoreline beneath storm clouds and a break of sunlight."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 One of the things that people tend to start around this time of year is a diary. They usually get filled for as long as your new year's resolutions last.
 

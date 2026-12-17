@@ -3,9 +3,9 @@ categories: Writing
 date: '2025-01-20'
 tags: ["Diary", "Writing", "Notebooks", "Twenty Five"]
 title: In Praise of Putting Pen to Paper
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “In Praise of Putting Pen to Paper”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "An open notebook shows a tangled scribble on one page, trailing into a smooth line across the other."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Around this time last year, I wrote in praise of writing a diary. I also rather misanthropically referred to it as a ["negativity casket"](https://mattischrome.com/posts/the-negativity-casket/) because I found that I was pouring a lot of negative feelings into the notebook. It's not really a diary as such because I don't write everyday and I also make other non-diaristic notes, but it does appear to have been something of a process that has helped me to work through my negative feelings.
 

@@ -3,9 +3,9 @@ categories: Books
 date: '2021-01-01'
 tags: ["Richard Powers", "Books", "Fiction", "Twenty", "Twenty One"]
 title: Richard Powers, Orfeo
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Richard Powers, Orfeo”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A circular petri dish contains branching dark microbial growths and several colorful colonies against a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 > "The mind may give up its desire to improve on creation and function as a faithful receiver of experience." John Cage
 

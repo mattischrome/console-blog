@@ -4,9 +4,9 @@ date: '2015-04-11'
 tableOfContents: true
 tags: ["Ideas", "The Simpsons", "Fifteen"]
 title: Consider the Donut
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Consider the Donut”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A yellow hand reaches toward scattered red and blue fragments against a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

@@ -4,9 +4,9 @@ date: '2012-05-31'
 tableOfContents: true
 tags: ["Music", "Album Digest", "May", "Jack White", "One Little Plane", "Beach House", "Oxia", "Twelve"]
 title: Album Digest, May 2012
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, May 2012”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A worn red upright piano casts the shadow of a guitarist holding an electric guitar across its keys and front."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Four albums for Album Digest May 2012:
 

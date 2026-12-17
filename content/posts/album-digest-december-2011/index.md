@@ -4,9 +4,9 @@ date: '2011-12-29'
 tableOfContents: true
 tags: ["Music", "Album Digest", "December", "Radio Slave", "Pinch and Shackleton", "Emika", "Eleven"]
 title: Album Digest, December 2011
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, December 2011”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Concentric magenta rings and scattered specks surround a dark center against a deep blue and gray background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Some rather brief pen pictures of this month’s albums. I’ve been a bit busy!
 

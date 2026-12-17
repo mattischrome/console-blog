@@ -4,9 +4,9 @@ date: '2025-01-14'
 tableOfContents: true
 tags: ["Recipe","Gluten Free","Twenty Five","Food"]
 title: Gluten Free Toad In The Hole
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Gluten Free Toad In The Hole”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "Golden sausages baked in a puffed, crisp batter fill a rectangular roasting pan."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 
 This is a weekly lifter of spirits during the winter months!

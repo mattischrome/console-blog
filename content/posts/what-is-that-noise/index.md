@@ -3,9 +3,9 @@ categories: Ideas
 date: '2014-08-17'
 tags: ["Ideas","Music","Biosphere","Fourteen","Electronic"]
 title: What IS That Noise?
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “What IS That Noise?”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A blue sound wave stretches across the sky above a frozen lake surrounded by snow-covered mountains."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 I recently spruced up a post I wrote four years ago about [Biosphere’s wonderful album Substrata](/posts/understated-classics-4/). I added the following footnote about the difference between voice samples and found sound:
 

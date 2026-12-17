@@ -3,9 +3,9 @@ categories: Writing
 date: '2020-06-01'
 tags: ["Blogging", "Writing", "Jekyll", "Software", "Liquid", "Rake", "zsh", "Twenty"]
 title: Sprucing up the Blog
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Sprucing up the Blog”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A central blog post about a mountain lake is surrounded by four smaller posts featuring nature scenes, linked by purple marks."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 This post explains some of the modifications I made to a minimal Jekyll theme to get this blog as I wanted it. This blog (currently) uses the excellent [Sidey theme](https://sidey-jekyll.netlify.app/about) by [Ronalds Vilciņš](https://www.ronaldsvilcins.com). His site looks eerily similar to this one, at least at time of writing.
 

@@ -4,9 +4,9 @@ date: '2017-12-29'
 tableOfContents: true
 tags: ["Music", "Lists", "Seventeen"]
 title: Top 10 Songs 2017
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Top 10 Songs 2017”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A colorful spiral galaxy swirls inside a rough, golden-brown rock against a dark blue, star-speckled background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 <!--more-->
 

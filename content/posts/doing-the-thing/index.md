@@ -3,9 +3,9 @@ categories: Life Experiences
 date: '2022-03-03'
 tags: ["Motivation", "Ideas", "Mood", "Twenty Two"]
 title: Doing the thing
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Doing the thing”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A thick orange rope tangled into a knot, with one loose end looping outward against a dark blue background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 I find it hard to get started on projects. This may have always been the case. I definitely remember instances of complex plans for school projects that I'd barely have time to finish. I once got up at 6AM to finish making a calendar in French—I thought it was going to be this outstanding piece of work that would genuinely replace my teacher's calendar! Reality didn't quite match the idea though.
 

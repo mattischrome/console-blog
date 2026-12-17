@@ -4,9 +4,9 @@ date: '2014-08-31'
 tableOfContents: true
 tags: ["Music", "Album Digest", "August", "Karl Hyde", "Underworld", "Brian Eno", "Lone", "FKA twigs", "Mogwai", "Fourteen"]
 title: Album Digest, August 2014
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, August 2014”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Geometric composition of colorful circles, rectangles, and a winding pink band, with a small black cat sitting at the lower right."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 The album digest returns with five albums by four artists.
 

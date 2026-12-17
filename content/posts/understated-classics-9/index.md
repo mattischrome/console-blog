@@ -5,9 +5,9 @@ slug: understated-classics-9
 tableOfContents: true
 tags: ["Understated Classics","Saint Etienne","Music","Pop","Electronic","Eleven"]
 title: 'Understated Classics #9: Tiger Bay by Saint Etienne'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #9: Tiger Bay by Saint Etienne”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A guitar-shaped landscape contains winding rivers, mountains, forests, and tiny cars traveling along its strings."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 17 December 2026."
 ---
 <!--more-->
 

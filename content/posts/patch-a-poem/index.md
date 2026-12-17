@@ -4,9 +4,9 @@ date: '2025-02-05'
 tableOfContents: true
 tags: ["Twenty Five", "Poem", "Writing", "Recipes", "Garden"]
 title: Patch (A poem)
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Patch (A poem)”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A large leafy branch forms an open circle above a small black cat sitting among rocks, with mountains and a lake in the distance."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 This is a short poem I wrote for Ingrid about our little herb garden. I am reproducing it here in celebration of work that is shortly going to start on our new garden!
 

@@ -4,9 +4,9 @@ date: '2015-06-30'
 tableOfContents: true
 tags: ["Music", "Album Digest", "June", "Hot Chip", "Jamie Xx", "Blanck Mass", "Holly Herndon", "The Orb", "Fifteen"]
 title: Album Digest, June 2015
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, June 2015”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A mirrored pattern of pink, teal, and black sound waves and abstract shapes stretches across a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 To reboot this series, Album Digest June 2015 features five fantastic albums from Hot Chip, Jamie xx, Blanck Mass, Holly Herndon, and The Orb. I could pick loads more as I've listened to a lot of albums since [February](/posts/album-digest-february-2015/) but I decided to focus on the more electronic material. This means that I have no excuses for not continuing next month with a rockier theme.
 

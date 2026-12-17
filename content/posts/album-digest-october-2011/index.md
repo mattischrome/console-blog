@@ -4,9 +4,9 @@ date: '2011-10-31'
 tableOfContents: true
 tags: ["Music", "Album Digest", "October", "Bjork", "Coldplay", "M83", "Radiohead", "Eleven"]
 title: Album Digest, October 2011
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, October 2011”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A branching network of colorful circles and curved lines radiates from a large navy circle on a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 This month we have albums by Björk, Coldplay, M83, and Radiohead.
 

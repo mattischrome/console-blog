@@ -4,9 +4,9 @@ date: '2012-03-31'
 tableOfContents: true
 tags: ["Album Digest", "March", "Music", "Fanfarlo", "The Shins", "Grails", "New Build", "Scuba", "Twelve"]
 title: Album Digest, March 2012
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, March 2012”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A wavy sound line flows into a colorful, layered burst of abstract shapes and speckles."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Five albums for Album Digest March 2012
 

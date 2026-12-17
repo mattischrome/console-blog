@@ -5,9 +5,9 @@ slug: civ-leaders-1
 tableOfContents: true
 tags: ["Fun", "Civ", "Nineteen", "Leaders"]
 title: 'Civ Leaders #1: Hojo Tokimune of Japan'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Civ Leaders #1: Hojo Tokimune of Japan”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Hojo Tokimune in samurai armor stands above a walled Japanese castle city, with mountains and a red sun behind him."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 
 Let's write a guide for all the leaders in Civ 6! It's a nice writing project and I seem to have plenty of time on my hands. For playing Civ VI that is, writing a post for every leader might be another matter...

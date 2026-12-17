@@ -3,9 +3,9 @@ categories: Ideas
 date: '2021-01-05'
 tags: ["Ideas", "Notes", "Life Experiences", "Resolutions", "Twenty One"]
 title: Some Tips For Saving Time
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Some Tips For Saving Time”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A smartphone screen shows scattered colorful geometric shapes on one side and neatly arranged shapes on the other, separated by an arrow."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 A non-exhaustive list of ideas for saving time:
 

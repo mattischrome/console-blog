@@ -4,9 +4,9 @@ date: '2011-04-30'
 tableOfContents: true
 tags: ["Music","Album Digest","April","Jamie Woon","Young Knives","Katy B","Elbow","Fabric","Eleven"]
 title: Album Digest, April 2011
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, April 2011”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Three dark blue spheres and a flowing pink ribbon float above a reflective sea, with a small cat sitting on the rocky shore."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

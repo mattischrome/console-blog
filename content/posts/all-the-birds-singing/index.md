@@ -4,9 +4,9 @@ date: '2014-09-02'
 tableOfContents: true
 tags: ["Evie Wyld", "Books", "Novel", "Fourteen"]
 title: Evie Wyld, All The Birds, Singing
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Evie Wyld, All The Birds, Singing”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A sheep with thick, flowing gray-and-white wool stands in profile against a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 I recently finished reading _All The Birds, Singing_, the second novel by [Evie Wyld](http://www.eviewyld.com). It’s about a woman called Jake who lives alone on a farm with a dog called Dog on an island somewhere off the coast of Britain. She has sheep to look after but something keeps coming in the middle of the night to kill them.
 

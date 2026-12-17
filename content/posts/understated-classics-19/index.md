@@ -4,9 +4,9 @@ date: '2012-08-15'
 slug: understated-classics-19
 tags: ["Understated Classics", "Kate Bush", "Music", "Twelve", "Pop", "Rock", "Electronic"]
 title: 'Understated Classics #19: The Dreaming by Kate Bush'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #19: The Dreaming by Kate Bush”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A disassembled electronic keyboard reveals its inner circuitry, with colorful sound waves displayed on a screen and flowing above the keys."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 > “I see the people working and see it working for them.” (_Sat In Your Lap_)
 

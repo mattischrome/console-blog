@@ -4,9 +4,9 @@ date: '2016-09-30'
 tableOfContents: true
 tags: ["Album Digest", "September", "Music", "Wilco", "MIA", "Local Natives", "Kaitlyn Aurelia Smith", "Susan Ciani", "Sixteen"]
 title: Album Digest, September 2016
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, September 2016”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Interwoven pink, teal, and navy bands form a looping abstract shape on a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 This month's album digest features albums by Wilco, M.I.A., Local Natives, and a collaboration between Kaitlyn Aurelia Smith and Suzanne Ciani.
 

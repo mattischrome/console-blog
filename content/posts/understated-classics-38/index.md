@@ -4,9 +4,9 @@ date: '2021-05-29'
 slug: understated-classics-38
 tags: ["Understated Classics", "Music", "Electronic", "Twenty One"]
 title: 'Understated Classics #38: Trance Nation (Various Artists)'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #38: Trance Nation (Various Artists)”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Concentric blue rings surround a glowing green center, crossed by looping orbital lines and tiny lights against a dark background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 I don't know about you, but lately I've been in need of some music that:
 

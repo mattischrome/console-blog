@@ -4,9 +4,9 @@ date: '2017-12-27'
 tableOfContents: true
 tags: ["Album Digest","December","Music","Bjork","Phoebe Bridgers","Watter","Neil Finn","Seventeen"]
 title: Album Digest, December 2017
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, December 2017”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Interwoven colorful ribbons form a tangled knot on the left and flow in wavy parallel bands to the right."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 <!--more-->
 

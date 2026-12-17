@@ -8,9 +8,9 @@ tag:
 - Twelve
 - Birthday
 title: Ted Hughes, April Birthday
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Ted Hughes, April Birthday”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A swallow flies across a green spring sky beneath a yellow sun, above clouds, distant hills, and budding plants."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 When your birthday brings the world under your window  
 And the [song-thrush](http://www.rspb.org.uk/wildlife/birdguide/name/s/songthrush/index.aspx) sings wet-throated in the dew  

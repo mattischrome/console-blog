@@ -5,9 +5,9 @@ slug: understated-classics-12
 tableOfContents: true
 tags: ["Understated Classics", "Roxette", "Music", "Pop", "Eleven"]
 title: 'Understated Classics #12: Look Sharp! by Roxette'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #12: Look Sharp! by Roxette”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A black cassette tape with a red sun and blue sky label sits beside its long blue ribbon unspooled in looping curves."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 17 December 2026."
 ---
 <!--more-->
 

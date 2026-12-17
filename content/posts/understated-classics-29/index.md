@@ -4,9 +4,9 @@ date: '2015-02-22'
 slug: understated-classics-29
 tags: ["Understated Classics", "Music", "Spiritualized", "Rock", "Fifteen"]
 title: 'Understated Classics #29: Let It Come Down by Spiritualized'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #29: Let It Come Down by Spiritualized”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-4.jpg
+hero_alt: "A black cat sits before a radiant horizon as golden bells and musical notes arc across a sky of torn-paper mountains."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 I listened to Let It Come Down by Spiritualized for the first time during a difficult time in my life. I think this will always affect my feelings towards it. For me it's a great big comfort blanket of a record. Coming after one of the all-time best break-up albums (in an artistic sense) in "Ladies and Gentlemen We Are Floating in Space" perhaps it's not that much of a surprise. Layered in orchestras, horn sections, and gospel choirs, it's not understated at all but hopefully I can persuade you that it is a classic.
 

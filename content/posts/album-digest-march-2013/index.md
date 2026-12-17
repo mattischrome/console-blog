@@ -3,9 +3,9 @@ categories: Music
 date: '2013-03-31'
 tags: ["Album Digest", "March", "Music", "David Bowie", "Thirteen"]
 title: Album Digest, March 2013
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, March 2013”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A silhouetted man in a fedora and suit raises one arm against a textured beige background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Just the David Bowie album this month as it’s pretty much the only new music that I’ve listened to.
 

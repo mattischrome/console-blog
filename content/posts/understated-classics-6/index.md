@@ -5,9 +5,9 @@ slug: understated-classics-6
 tableOfContents: true
 tags: ["Understated Classics", "Music", "The Shamen", "Electronic", "Ten"]
 title: 'Understated Classics #6: Arbor Bona Arbor Mala by The Shamen'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #6: Arbor Bona Arbor Mala by The Shamen”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A large, ancient tree with sprawling roots, layered green canopy, and hanging vines stands against a plain cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

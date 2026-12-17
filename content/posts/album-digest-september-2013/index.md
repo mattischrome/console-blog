@@ -4,9 +4,9 @@ date: '2013-09-30'
 tableOfContents: true
 tags: ["Album Digest", "September", "Music", "Arctic Monkeys", "BT", "Goldfrapp", "Janelle Monae", "Thirteen"]
 title: Album Digest, September 2013
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, September 2013”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A cream and pink audio waveform stretches across a dark background dotted with teal and gray circles."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 A nice diverse selection of albums this month:
 

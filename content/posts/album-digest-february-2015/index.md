@@ -4,9 +4,9 @@ date: '2015-03-01'
 tableOfContents: true
 tags: ["Music", "Album Digest", "February", "Aphex Twin", "The Orb", "Susanne Sundfør", "Fifteen"]
 title: Album Digest, February 2015
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, February 2015”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A close-up of a mechanical piano action pressing a key among the black and ivory keys."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

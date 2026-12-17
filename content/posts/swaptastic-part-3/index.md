@@ -3,9 +3,9 @@ categories: Football
 date: '2016-07-01'
 tags: ["Football", "Fun", "Stats", "Programming", "R", "Sixteen"]
 title: 'Swaptastic Part 3: The Shiny App'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Swaptastic Part 3: The Shiny App”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Two hands exchange a trading card showing a soccer player, with other player cards and a foil packet scattered on the green surface."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 The shiny app embedded below allows you to explore the number of packets you need to complete the Panini sticker album for this summer's Euro tournament. This builds on the results I presented in an [earlier post](link to earlier post) and allows you to explore how many fewer packets you need to buy when you have more friends to swap with. You can also vary the number of runs performed because the model runs considerably slower with more swappers involved.
 

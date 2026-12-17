@@ -4,9 +4,9 @@ date: '2011-02-02'
 tableOfContents: true
 tags: ["Programming", "Projects", "Games", "Fun", "Eleven"]
 title: Programming an UNO game, part 2
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Programming an UNO game, part 2”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A black UNO wild card with red, yellow, green, and blue sections lies over a blue card."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 It turns out that programming the UNO game is not that complicated once you start designing the thing. This post will get the rules and game elements clear.
 

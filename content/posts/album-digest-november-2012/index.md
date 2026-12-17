@@ -4,9 +4,9 @@ date: '2012-11-29'
 tableOfContents: true
 tags: ["Music", "Album Digest", "November", "Bat For Lashes", "Ital", "Bjork", "Brian Eno", "Twelve"]
 title: Album Digest, November 2012
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, November 2012”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A weathered upright piano stands in a wintry room, with a black cat beside it, books and a candle above, and a trumpet leaning nearby."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Pretty much a sliding scale between songs and electronic wibble on this month’s albums and a particularly damp, chilly feeling to proceedings too.
 

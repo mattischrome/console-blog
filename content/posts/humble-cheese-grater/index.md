@@ -3,9 +3,9 @@ categories: Food
 date: '2015-02-16'
 tags: ["Ideas", "Food", "Fifteen", "Cheese"]
 title: On The Humble Cheese Grater
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “On The Humble Cheese Grater”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A metal box grater shreds cheese into a pile on a countertop against an orange background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 You can't beat a good cheese grater. Cheese just tastes better in a sandwich once it has been grated. It's been proven by ACTUAL SCIENCE that this is the case: something about the increased surface area making it taste more zingy (NB. QI is not actually a peer-reviewed scientific journal). Of course the cheese we are grating here is a nice mature cheddar, you can't grate Camembert or Stilton (well _technically_ you can, but why would you?). There are even cheeses that can be grated but don't deserve it, take Red Leicester for example: the ear wax of the cheese world.
 

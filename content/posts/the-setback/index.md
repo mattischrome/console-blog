@@ -5,9 +5,9 @@ exceprt: Sometimes things don't go as planned...
 tableOfContents: true
 tags: ["Self Improvement", "Life Experiences", "Depression", "Films", "Ten"]
 title: The Setback
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “The Setback”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Two blue yarn balls sit on the floor, one unraveled with its loose end tucked inside, while a black cat watches from a distance."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Since the run there has been a bit of a hiatus in this blog. I wrote about how running was making me feel better. In fact, I should have said more. I recently stopped taking the antidepressants that I had been taking for eighteen months. This has been my longest period taking such medication but the running made me feel sufficiently good to decide that I could stop taking them.
 

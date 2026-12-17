@@ -3,10 +3,10 @@ categories: Travel
 date: '2018-02-20'
 tags: ["Australia", "Travel", "Eighteen"]
 title: Taking It Easy In Melbourne
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Taking It Easy In Melbourne”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
 layout: short
+hero: images/hero-2.jpg
+hero_alt: "A green-and-cream tram carries passengers past leafy streets and historic buildings in central Melbourne."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 On our first full day in Melbourne we took it easy. It was warm and sunny, so different to the weather we'd left behind!
 

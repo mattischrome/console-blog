@@ -3,9 +3,9 @@ categories: Mathematics
 date: '2013-07-29'
 tags: ["Ideas", "Maths", "Lists", "Thirteen"]
 title: 'Ideas for TV shows: Great Mathematicians'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Ideas for TV shows: Great Mathematicians”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A group of historical scholars gathers around a chalkboard showing a geometric diagram, with books and a celestial globe in a moonlit study."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 I want to see a TV show about great mathematicians of the past on a channel like BBC Four. Programmes about mathematics tend to be rather condescending, at least to anyone who has a bit of mathematical knowledge. Perhaps a way around this is to delve into the social and historical circumstances of the great mathematicians and how that along with their personality produced the mathematical results for which they are famous.
 

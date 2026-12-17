@@ -5,9 +5,9 @@ slug: understated-classics-2
 tableOfContents: true
 tags: ["Understated Classics", "The Aloof", "Music", "Electronic", "Ten"]
 title: 'Understated Classics #2: Sinking by The Aloof'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #2: Sinking by The Aloof”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A winding cream-colored path cuts through a dense dark pine forest beneath a large golden sun in a blue sky."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

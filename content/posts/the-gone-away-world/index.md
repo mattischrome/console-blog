@@ -3,9 +3,9 @@ categories: Books
 date: '2012-08-15'
 tags: ["Books", "Nick Harkaway", "Science Fiction", "Twelve"]
 title: Nick Harkaway, The Gone-Away World
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Nick Harkaway, The Gone-Away World”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A dark, streamlined bomb with tail fins floats against a mustard-yellow background, its midsection interrupted by a white gap."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 “The Gone-Away World” is a novel by Nick Harkaway. It’s about a world slightly askew to our own in which the powers-that-be have deigned to unleash a weapon that simply wipes the enemy out of existence. Unfortunately the enemies also have the same weapon and there are terrible consequences to the extent that the very fabric of reality is threatened. If you don’t already know what reification means, you will by the end.
 

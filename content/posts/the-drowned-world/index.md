@@ -4,9 +4,9 @@ date: '2010-08-14'
 tableOfContents: true
 tags: ["J. G. Ballard", "Reading Projects", "Science Fiction", "Books", "Ten"]
 title: J. G. Ballard, The Drowned World
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “J. G. Ballard, The Drowned World”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A flooded modernist building, overgrown with tropical vines and foliage, rises from dark water reflecting its warmly lit windows."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

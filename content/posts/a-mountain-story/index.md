@@ -3,9 +3,9 @@ categories: Short Fiction
 date: '2012-11-27'
 tags: ["Ideas", "Modelling", "Short Story", "Twelve"]
 title: A Mountain Story
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “A Mountain Story”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A black cat wearing purple sunglasses sits beside a snow-covered green bench as snow falls."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 A cat reaches the top of a mountain after a long climb through the snow. He is cold from the bottom of his fur to the tips of his claws. He is sodden and wet, and we all know how much a cat hates to be wet.
 

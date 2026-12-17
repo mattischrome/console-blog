@@ -3,9 +3,9 @@ categories: Life Experiences
 date: '2023-04-09'
 tags: ["Rules", "Thoughts", "Life Experiences", "Twenty Three"]
 title: A list for '23
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “A list for '23”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A long red, yellow, and blue knitted scarf curls across a sandy coastal landscape beneath a bright sun."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 A set of rules for living from now on (in no particular order):
 

@@ -4,9 +4,9 @@ date: '2012-02-28'
 tableOfContents: true
 tags: ["Music", "Album Digest", "February", "Burial", "John Talabot", "Lilacs and Champagne", "The 2 Bears", "Twelve"]
 title: Album Digest, February 2012
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, February 2012”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Abstract bands of dark teal and black with cream and bright pink streaks, speckles, and rippling textures."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 One EP and three albums for Album Digest February 2012:
 

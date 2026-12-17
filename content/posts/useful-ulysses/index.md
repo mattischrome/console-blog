@@ -4,9 +4,9 @@ date: '2014-08-21'
 tableOfContents: true
 tags: ["Writing","Software","Blogging","Fourteen"]
 title: Useful Ulysses
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Useful Ulysses”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A laptop displays a blank document beside stacked notes, with an arrow pointing from the notes toward the page."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

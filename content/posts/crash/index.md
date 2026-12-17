@@ -4,9 +4,9 @@ date: '2011-02-01'
 tableOfContents: true
 tags: ["Books", "Reading Projects", "J. G. Ballard", "Eleven", "Fiction"]
 title: J. G. Ballard, Crash
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “J. G. Ballard, Crash”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A heavily damaged car with a crushed front end and a shattered windshield."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

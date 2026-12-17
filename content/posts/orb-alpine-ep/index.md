@@ -3,9 +3,9 @@ categories: Music
 date: '2016-03-12'
 tags: ["Music", "The Orb", "Sixteen", "Electronic"]
 title: The Orb - Alpine EP
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “The Orb - Alpine EP”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A golden alpine bell with a flower-patterned strap rings above layered mountain peaks, surrounded by colorful sound waves."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 The Orb return with a new EP on the [Kompakt label](https://www.kompakt.fm) called "Alpine".
 

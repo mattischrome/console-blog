@@ -4,9 +4,9 @@ date: '2013-04-11'
 tableOfContents: true
 tags: ["Books", "Beat Generation", "Jack Kerouac", "Thirteen", "Fiction", "Films"]
 title: Why I Love On The Road
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Why I Love On The Road”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Two men drive a red convertible along a coastal highway overlooking the sea and distant mountains."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 I was fifteen when I first read ["On The Road"](http://www.goodreads.com/book/show/70401.On_the_Road) by [Jack Kerouac](http://en.wikipedia.org/wiki/Jack_Kerouac) and recently, after twice as much lifetime lived, I was able to watch [the film version directed by Walter Salles](http://www.imdb.com/title/tt0337692/).
 

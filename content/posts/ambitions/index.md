@@ -3,9 +3,9 @@ categories: Ideas
 date: '2012-11-10'
 tags: ["Ideas", "Lists", "Self Improvement", "Twelve"]
 title: Ambitions
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Ambitions”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A small green sprout with two leaves grows from a mound of soil against a warm yellow background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Sometimes, when I am feeling a bit down, I like to write down some of my ambitions. As you can see from this list they are mostly pretty humble but they are also a bit cheesy and embarassing, so I have put them after the fold!
 

@@ -3,10 +3,10 @@ categories: Blogging
 date: '2025-02-01'
 tags: ["Blogging", "Writing", "Streak", "Twenty Five", "Hugo"]
 title: Into February
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Into February”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
 layout: short
+hero: images/hero-2.jpg
+hero_alt: "A steam locomotive travels through a snowy mountain landscape beneath towering clouds of steam, with the pale winter sun low on the horizon."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Having made it to one post per day in January, we now move into February: that graveyard of good habits for the new year. What is it about flipping over the calendar to a new month that does away with our resolve to continue with our resolutions? My office calendar has a lovely picture of a German steam train in the snow, in case you were wondering. 
 

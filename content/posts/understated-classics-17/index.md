@@ -4,9 +4,9 @@ date: '2012-04-19'
 slug: understated-classics-17
 tags: ["Music", "Understated Classics", "Tricky", "Nearly God", "Twelve", "Electronic"]
 title: 'Understated Classics #17: Nearly God by Nearly God (Tricky)'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #17: Nearly God by Nearly God (Tricky)”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Three overlapping colored faces emerge as swirling ribbons above a black vinyl record, with distant mountains behind them."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 > Sit back and let it happen, / Let us take your time away.
 

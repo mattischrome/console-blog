@@ -7,9 +7,9 @@ tags:
   - "Happy New Year"
   - "Time Passing"
   - "Life Experiences"
-hero: images/hero-4.jpg
-hero_alt: "A small lone house sits in a barren field beneath a vast, dark storm cloud, with sunlight breaking through on the horizon."
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
+hero: images/hero.jpg
+hero_alt: "A red-and-yellow polka-dot party horn curls across the scene amid colorful confetti, while a small black cat sits in the corner."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 This is a quick blog post to say Happy New Year. I've got lots of things to write about, including my favourite albums of last year and a whole month in Australia. Obviously you don't spend a whole month in Australia and blog about it while you're there because someone will come and rob your house.
 

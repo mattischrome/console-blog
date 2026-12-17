@@ -4,9 +4,9 @@ date: '2011-03-18'
 tableOfContents: true
 tags: ["Books", "Reading Projects", "Eleven"]
 title: More Books
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “More Books”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A rocket flies in a wide loop against a dark blue background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

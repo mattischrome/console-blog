@@ -4,9 +4,9 @@ date: '2012-12-31'
 tableOfContents: true
 tags: ["Album Digest", "December", "Music", "Tracey Thorn", "Woob", "Tim Hecker", "Daniel Lopatin", "Burial", "Twelve"]
 title: Album Digest, December 2012
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, December 2012”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Abstract sound-wave forms in navy, teal, black, and magenta stretch across a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Three albums (one very Christmassey one!) and an EP this month.
 

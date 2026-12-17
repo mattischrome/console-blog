@@ -4,9 +4,9 @@ date: '2013-06-30'
 tableOfContents: true
 tags: ["Album Digest", "June", "Music", "Boards Of Canada", "Jon Hopkins", "Thirteen"]
 title: Album Digest, June 2013
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, June 2013”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A black cat sits in a harvested field with rows of golden stubble beneath a blue sky."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Just two albums this month as I am still enjoying last month's albums so much (and I spent loads of time getting reacquainted with Boards Of Canada at the start of the month). I listened to a few more albums but not often enough to write loads about them so there is an "honourable mention" section at the end of the post that briefly discusses a few more albums.
 

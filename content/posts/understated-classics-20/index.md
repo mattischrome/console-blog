@@ -5,9 +5,9 @@ slug: understated-classics-20
 tableOfContents: true
 tags: ["Music", "Understated Classics", "Nelly Furtado", "Twelve", "Pop"]
 title: 'Understated Classics #20: Folklore by Nelly Furtado'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #20: Folklore by Nelly Furtado”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A banjo lies diagonally among fallen leaves and delicate wildflowers on a weathered blue surface."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 It’s rather spooky but shortly after deciding to write about Nelly Furtado’s “Folklore” as the next [understated classic](/categories/understated-classics/), I found out that she has a new album out this week. As a result, I have been listening to a lot of her music while writing this post, and I’ve been enjoying it too.
 

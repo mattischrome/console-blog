@@ -4,9 +4,9 @@ date: '2013-05-31'
 tableOfContents: true
 tags: ["Album Digest", "May", "Music", "Lilacs and Champagne", "The Phoenix Foundation", "The National", "Vampire Weekend", "Thirteen"]
 title: Album Digest, May 2013
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, May 2013”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A bright pink electric guitar with a teal pickguard is surrounded by colorful zigzag marks on a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

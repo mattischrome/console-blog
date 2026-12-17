@@ -4,9 +4,9 @@ date: '2014-07-22'
 tableOfContents: true
 tags: ["Music", "The Orb", "Fourteen", "Electronic"]
 title: My Amazing Subversive Revolutionary Adolescence
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “My Amazing Subversive Revolutionary Adolescence”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A teacup with a black sphere and ripples sits on a table beside a plant, with a seaside view and a framed black cat behind it."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

@@ -4,9 +4,9 @@ date: '2011-06-21'
 tableOfContents: true
 tags: ["J. G. Ballard", "Books", "Reading Projects", "Science Fiction", "Eleven"]
 title: J. G. Ballard, Concrete Island
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “J. G. Ballard, Concrete Island”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A lone silver car sits on a weed-strewn concrete island surrounded by multilane highway ramps and guardrails."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

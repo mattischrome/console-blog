@@ -4,9 +4,9 @@ date: '2013-10-31'
 tableOfContents: true
 tags: ["Album Digest", "October", "Music", "Chvrches", "Darkside", "Four Tet", "HAIM", "Thirteen"]
 title: Album Digest, October 2013
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, October 2013”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A cream electric guitar stretches across a dark blue background, with teal and pink streaks extending from its strings."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Four great albums this month for the last album digest in a while.
 

@@ -3,9 +3,9 @@ categories: Programming
 date: '2022-02-03'
 tags: ["Ruby","FFI","Programming","Learning new things","Twenty Two"]
 title: What is FFI anyway?
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “What is FFI anyway?”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Two blue circuit boards connect through a red central component, with pins and traces suggesting communication between different systems."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 At the moment I can’t compile this blog locally because my `ruby-ffi` install is somehow wrong and is preventing Jekyll from running on my recently upgraded Mac system. Fortunately the site still compiles on Netlify, or else you wouldn’t be reading this!
 

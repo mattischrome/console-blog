@@ -3,9 +3,9 @@ categories: Films
 date: '2023-05-31'
 tags: ["Movies", "South Korea", "Detective Story", "Twenty Three"]
 title: Decision to Leave
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Decision to Leave”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A hand holds a phone displaying a woman’s profile, with a black cat sitting in the dark background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 I gave up writing reviews of movies because:
 

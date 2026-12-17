@@ -4,9 +4,9 @@ date: '2015-10-31'
 slug: understated-classics-32
 tags: ["Understated Classics", "Liars", "Music", "Fifteen"]
 title: 'Understated Classics #32: They Were Wrong So We Drowned by Liars'
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Understated Classics #32: They Were Wrong So We Drowned by Liars”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A tangled wooden structure decorated with torn, weathered cloth flags and a crescent-shaped blue banner stands against a bare beige wall."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 As it is Halloween, I'm writing about a spooky understated classic. Liars' second album "They Were Wrong, So We Drowned" is a concept album about witches. It was the first of their albums that I owned having heard their name mentioned among those in the New York Post-punk revival scene at the start of the 00s.
 

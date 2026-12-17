@@ -4,9 +4,9 @@ date: '2017-12-26'
 tableOfContents: true
 tags: ["Recipe", "Tomato Free", "Seventeen", "Food", "Gluten Free"]
 title: Turkey and Sweet Potato Stew
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Turkey and Sweet Potato Stew”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A bowl of turkey and sweet potato stew with carrots and herbs sits beside a black cat and a sprig of parsley."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Here's a recipe to use up your turkey leftovers after Christmas.
 

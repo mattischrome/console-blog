@@ -4,9 +4,9 @@ date: '2013-08-14'
 tableOfContents: true
 tags: ["Life Experiences", "Work", "Thirteen"]
 title: The Truth About Work
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “The Truth About Work”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "An empty office with a desk, mug, potted plant, and rolling chair beside a sunlit window."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

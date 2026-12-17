@@ -3,9 +3,9 @@ categories: Life Experiences
 date: '2017-11-03'
 tags: ["News", "Fun", "Seventeen"]
 title: Suits Me
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Suits Me”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A faceless man wears a dark suit, white shirt, coral tie, and blue pocket square against a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 In recent weeks I have worn a suit to work. I bought a new furry woolly suit a few weeks ago and have alternated between it and my old one. I also bought new shoes that gave me blisters and made me cry. Enough time has passed that by now it feels natural rather than silly and those shoes don't eat my feet as much as they used to. 
 

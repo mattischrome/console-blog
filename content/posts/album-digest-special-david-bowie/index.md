@@ -4,9 +4,9 @@ date: '2016-02-01'
 tableOfContents: true
 tags: ["Music", "Album Digest", "David Bowie", "Sixteen"]
 title: Album Digest, David Bowie RIP
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, David Bowie RIP”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "Two bright pink silhouettes embrace beside a concrete wall beneath a full moon, with a city skyline reflected in puddles."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 I thought I'd add three of my favourite David Bowie albums to my review of Blackstar to a form an album digest tribute. Also among my favourites but not included here is "Outside", which will be included in the understated classics (currently it's number 66) at some point. I thought about bumping "Outside" up the running order but I'd like to be objective about it when its turn comes.
 

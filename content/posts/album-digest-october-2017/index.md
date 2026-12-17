@@ -4,9 +4,9 @@ date: '2017-10-31'
 tableOfContents: true
 tags: ["Album Digest", "October", "Music", "Mary Epworth", "Kaitlyn Aurelia Smith", "Four Tet", "Rival Consoles", "Seventeen"]
 title: Album Digest, October 2017
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, October 2017”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A wooden analog synthesizer with colorful patch cables, knobs, and a row of blue touch keys."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

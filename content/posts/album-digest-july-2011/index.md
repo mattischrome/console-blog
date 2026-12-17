@@ -3,9 +3,9 @@ categories: Music
 date: '2011-07-31'
 tags: ["Album Digest", "July", "Music", "SBTRKT", "Zomby", "Brian Eno", "Bon Iver", "Washed Out", "Eleven"]
 title: Album Digest, July 2011
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, July 2011”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A collage of torn black, gray, pink, and lavender paper, with tree branches, a moon, and a small black cat."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 Quite a mixed bag this month.
 

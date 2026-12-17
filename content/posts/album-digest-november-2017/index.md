@@ -4,9 +4,9 @@ date: '2017-12-07'
 tableOfContents: true
 tags: ["Album Digest","November","Music","0110100 01010100","Four Tet","James Holden","Daniele Luppi","Parquet Courts","Karen O","Fever Ray","Seventeen"]
 title: Album Digest, November 2017
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Album Digest, November 2017”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A weathered brass saxophone floats against a cream background, with a vivid pink ribbon of sound looping around it."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

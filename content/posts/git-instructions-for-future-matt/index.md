@@ -4,9 +4,9 @@ date: "2024-01-07"
 slug: git-instructions-for-future-matt
 tags: ["Coding","Twenty Four","Blogging","Hugo","git"]
 title: Some Git Instructions for Future Matt
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Some Git Instructions for Future Matt”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "A Git commit graph shows a black branch splitting into blue and red paths that rejoin at the other end."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Dear Future Matt,
 

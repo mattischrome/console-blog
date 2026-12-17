@@ -4,9 +4,9 @@ date: '2017-04-11'
 tableOfContents: true
 tags: ["Writing","Blogging","Software","Seventeen"]
 title: Changes
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Changes”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A laptop displays a collage of many similar landscape thumbnails beside a grid of varied abstract designs."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
 ---
 <!--more-->
 

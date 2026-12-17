@@ -4,9 +4,9 @@ date: '2025-01-25'
 tableOfContents: true
 tags: ["Twenty Five", "Theatre", "Terrence Rattigan", "Drama", "Play"]
 title: Summer 1954
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Summer 1954”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-3.jpg
+hero_alt: "Symmetrical abstract forms in navy, teal, and purple curve around a narrow cream-colored opening, with circles and vertical bars at the sides."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Summer 1954 is a pair of one-act plays by Sir Terrence Rattigan that are currently being performed together at the Chichester Festival Theatre. I really enjoyed both plays.
 

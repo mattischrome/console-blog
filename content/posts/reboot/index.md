@@ -3,9 +3,9 @@ categories: Writing
 date: '2018-06-10'
 tags: ["Writing", "Ideas", "Blogging", "Eighteen"]
 title: Reboot
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “Reboot”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A browser window displays six abstract geometric designs, surrounded by large teal and mustard shapes."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 As much as I hate to write about writing, especially when I write so infrequently, I feel I need to reboot this blog. I wrote so few posts in recent months I considered giving up altogether.
 

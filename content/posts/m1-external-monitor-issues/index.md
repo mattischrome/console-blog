@@ -3,9 +3,9 @@ categories: Technology
 date: '2022-05-22'
 tags: ["Technology", "Hardware", "M1", "Monitor", "MacOS", "Apple", "Twenty Two"]
 title: M1 External Monitor Issues
-hero: images/hero.jpg
-hero_alt: "Illustration for the post “M1 External Monitor Issues”"
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 6 October 2026."
+hero: images/hero-2.jpg
+hero_alt: "A desktop monitor displays horizontal streaks and distortion across its otherwise dark screen."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 15 December 2026."
 ---
 Since moving to an M1 Mac, I've noticed some issues with my second screen that I do not experience with my previous Intel Mac or with my current work laptop, which is a Dell Intel PC running Windows 10.
 
