@@ -5,6 +5,7 @@ tags: ["Album Revisit","Parquet Courts","Music","Rock","Indie","Twenty Five"]
 title: Parquet Courts, Sympathy For Life
 hero: images/parquet-courts-sympathy-for-life.jpg
 hero_alt: "Parquet Courts, Sympathy For Life"
+layout: album_review
 ---
 Getting back to my occasional album revisits, I'd like to consider the 2021 Parquet Courts album "Sympathy For Life". This is partly because I own it on vinyl and put it on the other day while I was doing some rather humdrum data downloading at work. It's that kind of album, quite loose and jam-based.
 

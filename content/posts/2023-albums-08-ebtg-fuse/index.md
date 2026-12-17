@@ -6,6 +6,7 @@ tags: ["Album Digest", "Music", "Twenty Three", "Albums", "EBTG", "Electronic"]
 title: '2023 Albums of the Year #8: Everything But The Girl, Fuse'
 hero: images/ebtg-fuse.jpeg
 hero_alt: "2023 Albums of the Year #8: Everything But The Girl, Fuse"
+layout: album_review
 ---
 As you get older nostalgia becomes an ever important part of listening to music.
 {{< marginfigure src="images/ebtg-fuse.jpeg" alt="Cover of Fuse by Everything But The Girl" caption="Cover of _Fuse_ by Everything But The Girl" >}}

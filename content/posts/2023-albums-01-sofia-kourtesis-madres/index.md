@@ -6,6 +6,7 @@ tags: ['Album Digest','Music','Twenty Three','Albums','Sofia Kourtesis','Electro
 title: '2023 Albums of the Year #1: Sofia Kourtesis, Madres'
 hero: images/sofia-kourtesis-madres.jpeg
 hero_alt: "2023 Albums of the Year #1: Sofia Kourtesis, Madres"
+layout: album_review
 ---
 Sofia Kourtesis is a Berlin-based Peruvian dance producer, "Madres" is her debut album which follows on from a 2021 EP "Fresia Magdalena".
 {{< marginfigure src="images/sofia-kourtesis-madres.jpeg" alt="Cover of Madres by Sofia Kourtesis" caption="Cover of _Madres_ by Sofia Kourtesis" >}}

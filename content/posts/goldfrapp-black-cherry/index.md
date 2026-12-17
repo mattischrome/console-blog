@@ -5,6 +5,7 @@ tags: ["Music", "Dance", "Goldfrapp", "Album Revisit", "Twenty Three"]
 title: Goldfrapp - Black Cherry
 hero: images/goldfrapp-black-cherry.jpg
 hero_alt: "Goldfrapp - Black Cherry"
+layout: album_review
 ---
 _This is the first in an unplanned series of **album revisits**, I will write a post explaining the process soon._
 

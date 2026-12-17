@@ -6,6 +6,7 @@ tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Barry Can't Swim", "E
 title: '2023 Albums of the Year #3: Barry Can''t Swim, When Will We Land?'
 hero: images/barry-cant-swim-when-will-we-land.jpeg
 hero_alt: "2023 Albums of the Year #3: Barry Can't Swim, When Will We Land?"
+layout: album_review
 ---
 Some albums you come to one way: a good review on a blog you respect,
 {{< marginfigure src="images/barry-cant-swim-when-will-we-land.jpeg" alt="Cover of _When Will We Land_ by Barry Can't Swim" caption="Cover of _When Will We Land_ by Barry Can't Swim" >}}

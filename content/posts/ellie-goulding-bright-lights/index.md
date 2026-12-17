@@ -5,6 +5,7 @@ tags: ["Music", "Album Revisit", "Ellie Goulding", "Pop", "Twenty Three"]
 title: Ellie Goulding - Bright Lights
 hero: images/ellie-goulding-bright-lights.jpg
 hero_alt: "Ellie Goulding - Bright Lights"
+layout: album_review
 ---
 So today [my random album script](/posts/how-random-should-things-be/) picked out "Bright Lights" by Ellie Goulding, an album I wasn't sure I've ever listened to. I looked in my music library and there it was! As a result this is not so much an [album revisit](/tags/album-revisit/) as an album _visit_.
 

@@ -6,6 +6,7 @@ tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Nation of Language", 
 title: '2023 Albums of the Year #5: Nation of Language, Strange Disciple'
 hero: images/nation-of-language-strange-disciple.jpeg
 hero_alt: "2023 Albums of the Year #5: Nation of Language, Strange Disciple"
+layout: album_review
 ---
 It would be remiss of me to claim that this is a placeholder for any number 
 {{< marginfigure src="images/nation-of-language-strange-disciple.jpeg" alt="Cover of Strange Disciple by Nation of Language" caption="Cover of _Strange Disciple_ by Nation of Language" >}}

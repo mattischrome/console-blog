@@ -5,6 +5,7 @@ tags: ["Twenty Five","Music","Album Revisit","Peter Gabriel","Pop","Rock"]
 title: Peter Gabriel, So
 hero: images/peter-gabriel-so.jpg
 hero_alt: "Peter Gabriel, So"
+layout: album_review
 ---
 I recently watched the entry about Peter Gabriel's 1986 album "So" in the Classic Albums series on Amazon Prime. It was an entertaining way to fill an evening hour. 
 

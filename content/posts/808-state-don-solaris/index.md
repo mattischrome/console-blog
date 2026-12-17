@@ -5,6 +5,7 @@ tags: ["Album", "Music", "Electronica", "Dance", "Understated Classics", "Album 
 title: 808 State, Don Solaris
 hero: images/808_state_don_solaris.jpg
 hero_alt: "808 State, Don Solaris"
+layout: album_review
 ---
 I sometimes wonder if I picked the correct 808 State album for my understated classics series. That's because today I was listening to their 1996 album _Don Solaris_ and it's pretty darn good. For understated classics I chose their earlier effort _Gorgeous_, partly out of the belief that probably no one else ever would, but also because _10X10_ and _Plan 9_ are such total bangers.
 

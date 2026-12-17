@@ -6,6 +6,7 @@ tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Maara", "Electronic"]
 title: '2023 Albums of the Year #7: Maara, The Ancient Truth'
 hero: images/maara-ancient-truth.jpeg
 hero_alt: "2023 Albums of the Year #7: Maara, The Ancient Truth"
+layout: album_review
 ---
 There isn't a great deal I can write about The Ancient Truth without sounding vague and anodyne.
 {{< marginfigure src="images/maara-ancient-truth.jpeg" alt="Cover of The Ancient Truth by Maara" caption="Cover of _The Ancient Truth_ by Maara" >}}

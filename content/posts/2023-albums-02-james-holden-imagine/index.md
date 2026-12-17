@@ -5,6 +5,7 @@ tags: ["Album Digest", "Music", "Twenty Three", "Albums", "James Holden", "Elect
 title: '2023 Albums of the Year #2: James Holden, Imagine This is a High Dimensional Space of All Possibilities'
 hero: images/james-holden-imagine.jpeg
 hero_alt: "2023 Albums of the Year #2: James Holden, Imagine This is a High Dimensional Space of All Possibilities"
+layout: album_review
 ---
 "Cool artwork! No, we don't have it but it's coming in next week."{{< marginfigure src="images/james-holden-imagine.jpeg" alt="Cover of Imagine This is a High Dimensional Space of All Possibilities by James Holden" caption="Cover of _Imagine This is a High Dimensional Space of All Possibilities_ by James Holden" >}}
 

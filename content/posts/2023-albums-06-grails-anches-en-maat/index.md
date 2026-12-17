@@ -6,6 +6,7 @@ tags: ["Album Digest", "Music", "Twenty Three", "Albums", "Grails", "Rock"]
 title: '2023 Albums of the Year #6: Grails, Anches en Maat'
 hero: images/grails-anches-en-maat.jpeg
 hero_alt: "2023 Albums of the Year #6: Grails, Anches en Maat"
+layout: album_review
 ---
 Grails are one of those bands who always get played a lot at my house.
 {{< marginfigure src="images/grails-anches-en-maat.jpeg" alt="Cover of Anches en Maat by Grails" caption="Cover of _Anches en Maat_ by Grails" >}}
