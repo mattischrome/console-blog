@@ -50,7 +50,7 @@ categories: "Music"          # the first category sets the post's colour
 tags: [Twenty Six, Albums]
 date: "2026-11-07"
 draft: false
-layout: long                 # long | short | photo
+layout: long                 # long | short | photo | album_review
 hero: images/hero.jpg        # optional; tops the post and its card
 hero_alt: "What the hero shows"
 hero_caption: "Optional caption, *markdown* allowed"
@@ -60,7 +60,7 @@ toc: true                    # optional table of contents (h2–h3)
 
 | Key | What it does |
 |---|---|
-| `layout` | `long` is the standard article layout, `short` uses larger type in a cosier column, and `photo` shows the hero full-width and puts the text second. |
+| `layout` | `long` is the standard article layout, `short` uses larger type in a cosier column, `photo` shows the hero full-width and puts the text second, and `album_review` reads like `long` but its card shows the hero (the album cover) square and untinted. Start one with `hugo new content --kind album_review posts/<slug>`. |
 | `hero` | The image on the post and on its listing card (cropped to 4:3 on cards). Posts without one get the default hero. |
 | `toc` | Adds a table of contents, with a small ↑ link back to the top beside each heading. The older `tableOfContents: true` (set by `scripts/toc_script.py`) works too. |
 | `categories` | Only the **first** category counts. It picks the colour (see [Category colours](#category-colours)). |

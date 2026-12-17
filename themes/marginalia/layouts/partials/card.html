@@ -22,19 +22,25 @@
   Posts with `layout: photo` get `card-photo`: a polaroid-style card with the
   photo uncropped and untinted, the title as a caption underneath, and no
   summary (see "Photo cards" in main.css).
+
+  Posts with `layout: album_review` get `card-album`: an ordinary card whose
+  hero (the album cover) is cropped square and left untinted (see "Album
+  cards" in main.css).
 */ -}}
 {{- $heroRes := "" -}}
 {{- with .Params.hero -}}{{- $heroRes = $.Resources.Get . -}}{{- end -}}
 {{- $hero := or site.Params.default_hero ("images/default-hero.svg" | relURL) -}}
 {{- $isPhoto := eq .Layout "photo" -}}
-<article class="card{{ if $isPhoto }} card-photo{{ end }} {{ partial "category-class.html" . }}">
+{{- $isAlbum := eq .Layout "album_review" -}}
+<article class="card{{ if $isPhoto }} card-photo{{ end }}{{ if $isAlbum }} card-album{{ end }} {{ partial "category-class.html" . }}">
   <figure class="card-hero">
     {{- /* aspect-ratio + object-fit:cover in CSS keep every hero at 4:3 */ -}}
     {{- /* cropped to 4:3 at build time too, so no pixels are wasted;
            cards are never wider than ~24rem (17rem min grid column) */ -}}
     {{- with $heroRes -}}
-    {{- /* photo cards keep the photo's own shape (no build-time crop) */ -}}
-    {{- $ratio := cond $isPhoto "" "4:3" -}}
+    {{- /* photo cards keep the photo's own shape (no build-time crop);
+           album covers are cropped square */ -}}
+    {{- $ratio := cond $isPhoto "" (cond $isAlbum "1:1" "4:3") -}}
     {{ partial "responsive-img.html" (dict "img" . "widths" (slice 400 800) "ratio" $ratio "sizes" "(max-width: 40rem) calc(100vw - 2rem), 24rem" "alt" "") }}
     {{- else -}}
     <img src="{{ $hero }}" alt="" loading="lazy" decoding="async">

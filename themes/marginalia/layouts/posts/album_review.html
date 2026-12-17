@@ -1,0 +1,4 @@
+{{- /* posts/album_review.html — album reviews (front matter: layout: album_review).
+       Reads like a long post; the hero is the album cover, which cards show
+       square and untinted (see card.html and "Album cards" in main.css). */ -}}
+{{ define "main" }}{{ partial "single-article.html" (dict "page" . "variant" "long") }}{{ end }}

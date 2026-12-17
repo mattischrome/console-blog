@@ -14,7 +14,8 @@
   Rather than pagefind's stock widget, results use pagefind's JS API and are
   drawn with the same markup as card.html, so they get the sticker cards,
   category colours and 4:3 tinted heroes. Each post page passes pagefind its
-  hero (image), category, colour class (cat_class) and date via
+  hero (image), category, colour class (cat_class), date and, for album
+  reviews, card:album (square, untinted hero) via
   data-pagefind-meta attributes in single-article.html.
 
   Supports ?q=… links, e.g. /search/?q=wilco
@@ -64,7 +65,7 @@
       const cls = /^cat-[a-z0-9-]+$/.test(m.cat_class || "") ? m.cat_class : "cat-default";
       const img = m.image || DEFAULT_HERO;
       return `
-        <article class="card ${cls}">
+        <article class="card${m.card === "album" ? " card-album" : ""} ${cls}">
           <figure class="card-hero"><img src="${esc(img)}" alt="" loading="lazy"></figure>
           ${m.category ? `<span class="chip">${esc(m.category)}</span>` : ""}
           <h2 class="card-title"><a class="card-link" href="${esc(r.url)}">${esc(m.title || r.url)}</a></h2>

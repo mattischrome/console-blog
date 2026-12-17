@@ -461,6 +461,11 @@ hr { border: 0; border-top: 2px dashed var(--line); margin: 2.5rem 0; }
   pointer-events: none;
 }
 
+/* Album cards (posts with `layout: album_review`) — the hero is the album
+   cover, so it is shown square and in its own colours, untinted.           */
+.card-album .card-hero { aspect-ratio: 1 / 1; }
+.card-album .card-hero::after { display: none; }   /* no category tint */
+
 /* Photo cards (posts with `layout: photo`) — a polaroid: the photo sits
    uncropped and untinted inside a white frame with a deeper bottom edge,
    the title becomes a centred caption, and the card tilts a little more
