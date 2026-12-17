@@ -4,9 +4,9 @@ date: '2010-12-28'
 tableOfContents: true
 tags: ["Programming", "Projects", "Games", "Ten", "Fun"]
 title: Programming an UNO game
-hero: images/hero-2.jpg
-hero_alt: "Four UNO cards in blue, red, yellow, and green, each displaying a white oval symbol."
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
+hero: images/hero-3.jpg
+hero_alt: "Colorful UNO cards with blank shapes—circle, triangle, square, and diamond—lie scattered across a paper surface."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 17 December 2026."
 ---
 <!--more-->
 

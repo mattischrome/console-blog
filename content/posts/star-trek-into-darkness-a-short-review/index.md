@@ -3,9 +3,9 @@ categories: Films
 date: '2013-05-17'
 tags: ["Films", "Science Fiction", "Thirteen"]
 title: 'Star Trek: Into Darkness - A Short Review'
-hero: images/hero-2.jpg
-hero_alt: "The USS Enterprise starship floats against a dark background."
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
+hero: images/hero-7.jpg
+hero_alt: "Moviegoers wearing 3D glasses watch a large screen showing a stylized space scene with planets and geometric city shapes."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 17 December 2026."
 ---
 I saw _Star Trek: Into Darkness_ last night in 3D at the IMAX in Waterloo. I am going to have to separate this into a review into two parts, a review of the film and a review of the viewing experience. I am not completely happy with how the film experience is changed by the 3D and the super big screen and I will try to explain what I mean.
 
