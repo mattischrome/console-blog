@@ -3,9 +3,9 @@ categories: Politics and Beliefs
 date: '2011-01-24'
 tags: ["Politics", "Tolerance", "News", "Eleven", "Internet"]
 title: In Defence Of Tolerance
-hero: images/hero-2.jpg
-hero_alt: "Two robed travelers enter a stone church with an open wooden door, overlooking a sunlit village and mountains."
-hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 16 December 2026."
+hero: images/hero-3.jpg
+hero_alt: "Interlocking segmented rings in blue, purple, red, and green form a colorful abstract symbol on a cream background."
+hero_caption: "Image generated with OpenAI’s gpt-image-2.5-sunburst on 18 December 2026."
 ---
 I’ve found twitter to be a bit boring lately but today a perfect storm brew up and once again the Daily Mail and one of its odious columnists was at its centre. Melanie Phillips’ opinion piece was a perfectly constructed piece of trolling that implied that since the repeal of section 28, schools have been flooded with an influx of gay propaganda in subjects like maths, history and geography. Well I’m all for it, Alan Turing _was_ a genius brutally mistreated by his country despite turning the second world war in favour of the allies - that story is maths and history is combined. Meanwhile, if you can spice up geography a bit go for it. I am not sure what you would do, discuss routes for pride marches? After all, the subject is hideously out of date now that we all have google maps on our phones.
 
