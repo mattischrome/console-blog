@@ -18,4 +18,4 @@ Yesterday we took my family (my gran, parents, sisters, nephews and neices) to s
 
 The kids loved it, especially the pirates telling dodgy pirate jokes, and a tinkerbell who communicated soley by kazoo (yet we all knew what she was saying). Other highlights were the mermaids (very relatable) and while the crocodile was not used to best effect, it was certainly fun when he finally appeared to deal with Captain Hook.
 
-It was almost a full house, with lots of family groups. Everyone seemed to enjoy and I'd say it's worth checking out if you live in the area. It's on until 30th December.
+It was almost a full house, with lots of family groups. Everyone seemed to enjoy it, and I'd say it's well worth checking out if you live in the area. It's on until 30th December.
