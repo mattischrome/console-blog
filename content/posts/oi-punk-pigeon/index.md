@@ -1,5 +1,5 @@
 ---
-title: 'A year ago: Oi! Punk Pigeon!'
+title: 'A Year Ago: Oi! Punk Pigeon!'
 categories: Photo
 layout: photo
 date: '2026-12-24T12:07:21+00:00'
